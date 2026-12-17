@@ -1,0 +1,737 @@
+team,team_country,group,confederation,no,player,position,birth_date,birthplace,birth_country,born_abroad,birth_lat,birth_lon,caps,goals,club,club_country,wikidata
+Egypt,Egypt,A,CAF,1,Essam El Hadary,GK,1973-01-15,Kafr El Battikh,Egypt,No,31.404,31.7378,158,0,Al Taawoun,KSA,Q523640
+Egypt,Egypt,A,CAF,2,Ali Gabr,DF,1989-01-01,Tanta,Egypt,No,30.7833,31.0,21,1,West Bromwich Albion,ENG,Q17180607
+Egypt,Egypt,A,CAF,3,Ahmed Elmohamady,DF,1987-09-09,El Mahalla El Kubra,Egypt,No,30.9667,31.1667,78,2,Aston Villa,ENG,Q456647
+Egypt,Egypt,A,CAF,4,Omar Gaber,MF,1992-01-30,Cairo,Egypt,No,30.0444,31.2358,24,0,Los Angeles FC,USA,Q2736028
+Egypt,Egypt,A,CAF,5,Sam Morsy,MF,1991-09-10,Wolverhampton,England,Yes,52.5842,-2.1253,5,0,Wigan Athletic,ENG,Q7407943
+Egypt,Egypt,A,CAF,6,Ahmed Hegazi,DF,1991-01-25,Ismailia,Egypt,No,30.5833,32.2667,45,1,West Bromwich Albion,ENG,Q2409638
+Egypt,Egypt,A,CAF,7,Ahmed Fathy,DF,1984-11-10,Benha,Egypt,No,30.4628,31.1797,126,3,Al Ahly,EGY,Q1954855
+Egypt,Egypt,A,CAF,8,Tarek Hamed,MF,1988-10-24,Mansoura,Egypt,No,31.05,31.3833,21,0,Zamalek,EGY,Q15984417
+Egypt,Egypt,A,CAF,9,Marwan Mohsen,FW,1989-02-26,Cairo,Egypt,No,30.0444,31.2358,24,4,Al Ahly,EGY,Q729896
+Egypt,Egypt,A,CAF,10,Mohamed Salah,FW,1992-06-15,Nagrig,Egypt,No,30.9725,30.8669,57,33,Liverpool,ENG,Q1354960
+Egypt,Egypt,A,CAF,11,Kahraba,FW,1994-04-13,Cairo,Egypt,No,30.0444,31.2358,19,3,Al-Ittihad,KSA,Q10557534
+Egypt,Egypt,A,CAF,12,Ayman Ashraf,DF,1991-04-09,Matarieh,Egypt,No,31.1833,32.0333,4,0,Al Ahly,EGY,Q2874906
+Egypt,Egypt,A,CAF,13,Mohamed Abdel Shafy,DF,1985-07-01,El-Marg,Egypt,No,30.1583,31.3336,51,1,Al Fateh,KSA,Q776925
+Egypt,Egypt,A,CAF,14,Ramadan Sobhi,FW,1997-01-23,Giza,Egypt,No,29.987,31.2118,23,1,Stoke City,ENG,Q17306422
+Egypt,Egypt,A,CAF,15,Mahmoud Hamdy,DF,1995-06-01,Kafr Ayoub Soliman,Egypt,No,30.4428,31.5921,0,0,Zamalek,EGY,Q28923557
+Egypt,Egypt,A,CAF,16,Sherif Ekramy,GK,1983-07-10,Cairo,Egypt,No,30.0444,31.2358,22,0,Al Ahly,EGY,Q721206
+Egypt,Egypt,A,CAF,17,Mohamed Elneny,MF,1992-07-11,El Mahalla El Kubra,Egypt,No,30.9667,31.1667,61,5,Arsenal,ENG,Q3318533
+Egypt,Egypt,A,CAF,18,Shikabala,FW,1986-03-05,Edfu,Egypt,No,24.9781,32.8789,29,2,Al Raed,KSA,Q1850464
+Egypt,Egypt,A,CAF,19,Abdallah El Said,MF,1985-07-13,Ismailia,Egypt,No,30.5833,32.2667,36,6,KuPS,FIN,Q2688057
+Egypt,Egypt,A,CAF,20,Saad Samir,DF,1989-04-01,Benha,Egypt,No,30.4628,31.1797,11,0,Al Ahly,EGY,Q1522911
+Egypt,Egypt,A,CAF,21,Trézéguet,MF,1994-10-01,Kafr el-Sheikh,Egypt,No,31.1143,30.9401,24,2,Kasımpaşa,TUR,Q6734350
+Egypt,Egypt,A,CAF,22,Amr Warda,FW,1993-09-17,Alexandria,Egypt,No,31.1975,29.8925,16,0,Atromitos,GRE,Q16235966
+Egypt,Egypt,A,CAF,23,Mohamed El Shenawy,GK,1988-12-18,Kafr el-Sheikh,Egypt,No,31.1143,30.9401,3,0,Al Ahly,EGY,Q17151209
+Russia,Russia,A,UEFA,1,Igor Akinfeev,GK,1986-04-08,Vidnoye,Russia,No,55.55,37.7,106,0,CSKA Moscow,RUS,Q203002
+Russia,Russia,A,UEFA,2,Mário Fernandes,DF,1990-09-19,São Caetano do Sul,Brazil,Yes,-23.6228,-46.5508,5,0,CSKA Moscow,RUS,Q2444565
+Russia,Russia,A,UEFA,3,Ilya Kutepov,DF,1993-07-29,Stavropol,Russia,No,45.05,41.9833,7,0,Spartak Moscow,RUS,Q4249487
+Russia,Russia,A,UEFA,4,Sergei Ignashevich,DF,1979-07-14,Moscow,Russia,No,55.7506,37.6175,122,8,CSKA Moscow,RUS,Q213980
+Russia,Russia,A,UEFA,5,Andrei Semyonov,DF,1989-03-24,Moscow,Russia,No,55.7506,37.6175,6,0,Akhmat Grozny,RUS,Q4415787
+Russia,Russia,A,UEFA,6,Denis Cheryshev,MF,1990-12-26,Nizhny Novgorod,Russia,No,56.3269,44.0075,11,0,Villarreal,ESP,Q246417
+Russia,Russia,A,UEFA,7,Daler Kuzyayev,MF,1993-01-15,Naberezhnye Chelny,Russia,No,55.7149,52.3697,6,0,Zenit Saint Petersburg,RUS,Q5210783
+Russia,Russia,A,UEFA,8,Yury Gazinsky,MF,1989-07-20,Komsomolsk-on-Amur,Russia,No,50.55,137.0,6,0,Krasnodar,RUS,Q8061503
+Russia,Russia,A,UEFA,9,Alan Dzagoev,MF,1990-06-17,Beslan,Russia,No,43.1833,44.5333,57,9,CSKA Moscow,RUS,Q20469
+Russia,Russia,A,UEFA,10,Fyodor Smolov,FW,1990-02-09,Saratov,Russia,No,51.53,46.035,32,12,Krasnodar,RUS,Q1883203
+Russia,Russia,A,UEFA,11,Roman Zobnin,MF,1994-02-11,Irkutsk,Russia,No,52.2892,104.28,12,0,Spartak Moscow,RUS,Q116922
+Russia,Russia,A,UEFA,12,Andrey Lunyov,GK,1991-11-13,Moscow,Russia,No,55.7506,37.6175,3,0,Zenit Saint Petersburg,RUS,Q1656985
+Russia,Russia,A,UEFA,13,Fyodor Kudryashov,DF,1987-04-05,Mamakan,Russia,No,57.8167,114.0,19,0,Rubin Kazan,RUS,Q2701361
+Russia,Russia,A,UEFA,14,Vladimir Granat,DF,1987-05-22,Ulan-Ude,Russia,No,51.8272,107.6064,12,1,Rubin Kazan,RUS,Q316929
+Russia,Russia,A,UEFA,15,Aleksei Miranchuk,MF,1995-10-17,Slavyansk-na-Kubani,Russia,No,45.2586,38.1247,18,4,Lokomotiv Moscow,RUS,Q11722657
+Russia,Russia,A,UEFA,16,Anton Miranchuk,MF,1995-10-17,Slavyansk-na-Kubani,Russia,No,45.2586,38.1247,6,0,Lokomotiv Moscow,RUS,Q24009868
+Russia,Russia,A,UEFA,17,Aleksandr Golovin,MF,1996-05-30,Kaltan,Russia,No,53.5167,87.2667,19,2,CSKA Moscow,RUS,Q15065431
+Russia,Russia,A,UEFA,18,Yuri Zhirkov,MF,1983-08-20,Tambov,Russia,No,52.7231,41.4539,84,2,Zenit Saint Petersburg,RUS,Q184261
+Russia,Russia,A,UEFA,19,Aleksandr Samedov,MF,1984-07-19,Moscow,Russia,No,55.7506,37.6175,48,7,Spartak Moscow,RUS,Q2416149
+Russia,Russia,A,UEFA,20,Vladimir Gabulov,GK,1983-10-19,Mozdok,Russia,No,43.75,44.65,10,0,Club Brugge,BEL,Q469534
+Russia,Russia,A,UEFA,21,Aleksandr Yerokhin,MF,1989-10-13,Barnaul,Russia,No,53.3567,83.7872,17,0,Zenit Saint Petersburg,RUS,Q597730
+Russia,Russia,A,UEFA,22,Artem Dzyuba,FW,1988-08-22,Moscow,Russia,No,55.7506,37.6175,23,11,Arsenal Tula,RUS,Q713439
+Russia,Russia,A,UEFA,23,Igor Smolnikov,DF,1988-08-08,Kamensk-Uralsky,Russia,No,56.4,61.9333,27,0,Zenit Saint Petersburg,RUS,Q2894444
+Saudi Arabia,Saudi Arabia,A,AFC,1,Abdullah Al-Mayouf,GK,1987-01-23,Riyadh,Saudi Arabia,No,24.6383,46.715,11,0,Al Hilal,KSA,Q22245519
+Saudi Arabia,Saudi Arabia,A,AFC,2,Mansoor Al-Harbi,DF,1987-10-19,Jeddah,Saudi Arabia,No,21.5292,39.1611,40,1,Al Ahli,KSA,Q3844881
+Saudi Arabia,Saudi Arabia,A,AFC,3,Osama Hawsawi,DF,1984-03-31,Mecca,Saudi Arabia,No,21.4225,39.8261,135,7,Al Hilal,KSA,Q1120791
+Saudi Arabia,Saudi Arabia,A,AFC,4,Ali Al-Bulaihi,DF,1989-11-21,Diriyah,Saudi Arabia,No,24.7333,46.5756,4,0,Al Hilal,KSA,Q22673980
+Saudi Arabia,Saudi Arabia,A,AFC,5,Omar Hawsawi,DF,1985-09-27,Riyadh,Saudi Arabia,No,24.6383,46.715,42,3,Al Nassr,KSA,Q3248924
+Saudi Arabia,Saudi Arabia,A,AFC,6,Mohammed Al-Breik,DF,1992-09-15,Mecca,Saudi Arabia,No,21.4225,39.8261,11,1,Al Hilal,KSA,Q21344522
+Saudi Arabia,Saudi Arabia,A,AFC,7,Salman Al-Faraj,MF,1989-08-01,Riyadh,Saudi Arabia,No,24.6383,46.715,43,3,Al Hilal,KSA,Q7405407
+Saudi Arabia,Saudi Arabia,A,AFC,8,Yahya Al-Shehri,MF,1990-06-26,Dammam,Saudi Arabia,No,26.4333,50.1,57,8,Leganés,ESP,Q8046913
+Saudi Arabia,Saudi Arabia,A,AFC,9,Hattan Bahebri,MF,1992-07-16,Jeddah,Saudi Arabia,No,21.5292,39.1611,5,0,Al Shabab,KSA,Q10536194
+Saudi Arabia,Saudi Arabia,A,AFC,10,Mohammad Al-Sahlawi,FW,1987-01-10,Hofuf,Saudi Arabia,No,25.3608,49.5997,40,28,Al Nassr,KSA,Q6891737
+Saudi Arabia,Saudi Arabia,A,AFC,11,Abdulmalek Al-Khaibri,MF,1986-03-13,Riyadh,Saudi Arabia,No,24.6383,46.715,36,0,Al Hilal,KSA,Q16218584
+Saudi Arabia,Saudi Arabia,A,AFC,12,Mohamed Kanno,MF,1994-09-22,Khobar,Saudi Arabia,No,26.3,50.2167,6,1,Al Hilal,KSA,Q22278509
+Saudi Arabia,Saudi Arabia,A,AFC,13,Yasser Al-Shahrani,DF,1992-05-25,Riyadh,Saudi Arabia,No,24.6383,46.715,37,0,Al Hilal,KSA,Q2888773
+Saudi Arabia,Saudi Arabia,A,AFC,14,Abdullah Otayf,MF,1992-08-03,Riyadh,Saudi Arabia,No,24.6383,46.715,16,1,Al Hilal,KSA,Q10557884
+Saudi Arabia,Saudi Arabia,A,AFC,15,Abdullah Al-Khaibari,MF,1996-08-16,Riyadh,Saudi Arabia,No,24.6383,46.715,5,0,Al Shabab,KSA,Q28716544
+Saudi Arabia,Saudi Arabia,A,AFC,16,Housain Al-Mogahwi,MF,1988-03-24,Hofuf,Saudi Arabia,No,25.3608,49.5997,18,1,Al Ahli,KSA,Q10558666
+Saudi Arabia,Saudi Arabia,A,AFC,17,Taisir Al-Jassim,MF,1984-07-25,Riyadh,Saudi Arabia,No,24.6383,46.715,132,19,Al Ahli,KSA,Q2083466
+Saudi Arabia,Saudi Arabia,A,AFC,18,Salem Al-Dawsari,MF,1991-08-19,Riyadh,Saudi Arabia,No,24.6383,46.715,33,4,Villarreal,ESP,Q3945419
+Saudi Arabia,Saudi Arabia,A,AFC,19,Fahad Al-Muwallad,FW,1994-09-14,Jeddah,Saudi Arabia,No,21.5292,39.1611,45,10,Levante,ESP,Q4116187
+Saudi Arabia,Saudi Arabia,A,AFC,20,Muhannad Assiri,FW,1986-10-14,Muhayil Asir governorate,Saudi Arabia,No,18.5464,42.0489,18,4,Al Ahli,KSA,Q6893662
+Saudi Arabia,Saudi Arabia,A,AFC,21,Yasser Al-Mosailem,GK,1984-02-27,Al-Ahsa Oasis,Saudi Arabia,No,25.4294,49.6219,32,0,Al Ahli,KSA,Q2083033
+Saudi Arabia,Saudi Arabia,A,AFC,22,Mohammed Al-Owais,GK,1991-10-10,Al-Ahsa governorate,Saudi Arabia,No,25.3833,49.6,6,0,Al Ahli,KSA,Q22677970
+Saudi Arabia,Saudi Arabia,A,AFC,23,Motaz Hawsawi,DF,1992-02-17,Jeddah,Saudi Arabia,No,21.5292,39.1611,17,0,Al Ahli,KSA,Q3866205
+Uruguay,Uruguay,A,CONMEBOL,1,Fernando Muslera,GK,1986-06-16,Buenos Aires,Argentina,Yes,-34.5997,-58.3819,97,0,Galatasaray,TUR,Q203749
+Uruguay,Uruguay,A,CONMEBOL,2,José Giménez,DF,1995-01-20,Toledo,Uruguay,No,-34.7403,-56.0908,42,5,Atlético Madrid,ESP,Q13634114
+Uruguay,Uruguay,A,CONMEBOL,3,Diego Godín,DF,1986-02-16,Rosario,Uruguay,No,-34.3189,-57.3523,116,8,Atlético Madrid,ESP,Q214903
+Uruguay,Uruguay,A,CONMEBOL,4,Guillermo Varela,DF,1993-03-24,Montevideo,Uruguay,No,-34.9059,-56.1913,3,0,Peñarol,URU,Q13422031
+Uruguay,Uruguay,A,CONMEBOL,5,Carlos Sánchez,MF,1984-12-02,Montevideo,Uruguay,No,-34.9059,-56.1913,36,1,Monterrey,MEX,Q5041766
+Uruguay,Uruguay,A,CONMEBOL,6,Rodrigo Bentancur,MF,1997-06-25,Colonia del Sacramento,Uruguay,No,-34.4699,-57.8434,7,0,Juventus,ITA,Q18817134
+Uruguay,Uruguay,A,CONMEBOL,7,Cristian Rodríguez,MF,1985-09-30,Juan Lacaze,Uruguay,No,-34.4234,-57.445,105,11,Peñarol,URU,Q314376
+Uruguay,Uruguay,A,CONMEBOL,8,Nahitan Nández,MF,1995-12-28,Punta del Este,Uruguay,No,-34.9557,-54.9381,12,0,Boca Juniors,ARG,Q17308148
+Uruguay,Uruguay,A,CONMEBOL,9,Luis Suárez,FW,1987-01-24,Salto,Uruguay,No,-31.3889,-57.9609,98,51,Barcelona,ESP,Q26517
+Uruguay,Uruguay,A,CONMEBOL,10,Giorgian de Arrascaeta,FW,1994-06-01,Nuevo Berlín,Uruguay,No,-32.9776,-58.0506,14,2,Cruzeiro,BRA,Q13578003
+Uruguay,Uruguay,A,CONMEBOL,11,Cristhian Stuani,FW,1986-10-12,Tala,Uruguay,No,-34.3433,-55.7674,41,5,Girona,ESP,Q2608851
+Uruguay,Uruguay,A,CONMEBOL,12,Martín Campaña,GK,1989-05-29,Maldonado,Uruguay,No,-34.9087,-54.9583,1,0,Independiente,ARG,Q1765916
+Uruguay,Uruguay,A,CONMEBOL,13,Gastón Silva,DF,1994-03-05,Salto,Uruguay,No,-31.3889,-57.9609,17,0,Independiente,ARG,Q3099240
+Uruguay,Uruguay,A,CONMEBOL,14,Lucas Torreira,MF,1996-02-11,Fray Bentos,Uruguay,No,-33.1294,-58.2999,3,0,Sampdoria,ITA,Q16302330
+Uruguay,Uruguay,A,CONMEBOL,15,Matías Vecino,MF,1991-08-24,Canelones,Uruguay,No,-34.5249,-56.2814,22,1,Inter Milan,ITA,Q2053358
+Uruguay,Uruguay,A,CONMEBOL,16,Maxi Pereira,DF,1984-06-08,Montevideo,Uruguay,No,-34.9059,-56.1913,125,3,Porto,POR,Q214886
+Uruguay,Uruguay,A,CONMEBOL,17,Diego Laxalt,MF,1993-02-07,Montevideo,Uruguay,No,-34.9059,-56.1913,6,0,Genoa,ITA,Q6999245
+Uruguay,Uruguay,A,CONMEBOL,18,Maxi Gómez,FW,1996-08-14,Paysandú,Uruguay,No,-32.3218,-58.0892,5,0,Celta Vigo,ESP,Q20994107
+Uruguay,Uruguay,A,CONMEBOL,19,Sebastián Coates,DF,1990-10-07,Montevideo,Uruguay,No,-34.9059,-56.1913,30,1,Sporting CP,POR,Q311941
+Uruguay,Uruguay,A,CONMEBOL,20,Jonathan Urretaviscaya,FW,1990-03-19,Montevideo,Uruguay,No,-34.9059,-56.1913,4,0,Monterrey,MEX,Q717580
+Uruguay,Uruguay,A,CONMEBOL,21,Edinson Cavani,FW,1987-02-14,Salto,Uruguay,No,-31.3889,-57.9609,101,42,Paris Saint-Germain,FRA,Q167790
+Uruguay,Uruguay,A,CONMEBOL,22,Martín Cáceres,DF,1987-04-07,Montevideo,Uruguay,No,-34.9059,-56.1913,76,4,Lazio,ITA,Q194107
+Uruguay,Uruguay,A,CONMEBOL,23,Martín Silva,GK,1983-03-25,Montevideo,Uruguay,No,-34.9059,-56.1913,11,0,Vasco da Gama,BRA,Q329545
+Iran,Iran,B,AFC,1,Alireza Beiranvand,GK,1992-09-21,Sarab-e Yas,Iran,No,33.4308,48.3431,22,0,Persepolis,IRN,Q4726869
+Iran,Iran,B,AFC,2,Mehdi Torabi,MF,1994-09-10,Eshtehard,Iran,No,35.7256,50.3661,17,4,Saipa,IRN,Q18210581
+Iran,Iran,B,AFC,3,Ehsan Hajsafi,DF,1990-02-25,Kashan,Iran,No,33.9881,51.4425,94,6,Olympiacos,GRE,Q2762113
+Iran,Iran,B,AFC,4,Rouzbeh Cheshmi,MF,1993-07-24,Tehran,Iran,No,35.6889,51.3897,10,1,Esteghlal,IRN,Q15981797
+Iran,Iran,B,AFC,5,Milad Mohammadi,DF,1993-09-29,Tehran,Iran,No,35.6889,51.3897,19,0,Akhmat Grozny,RUS,Q17523896
+Iran,Iran,B,AFC,6,Saeid Ezatolahi,MF,1996-10-01,Bandar-e Anzali,Iran,No,37.4731,49.4578,25,1,Amkar Perm,RUS,Q7398276
+Iran,Iran,B,AFC,7,Masoud Shojaei,MF,1984-06-09,Shiraz,Iran,No,29.6103,52.5311,74,8,AEK Athens,GRE,Q350867
+Iran,Iran,B,AFC,8,Morteza Pouraliganji,DF,1992-04-19,Babol,Iran,No,36.5511,52.6786,27,2,Al Sadd,QAT,Q6914597
+Iran,Iran,B,AFC,9,Omid Ebrahimi,MF,1987-09-16,Neka,Iran,No,36.6508,53.2992,30,0,Esteghlal,IRN,Q7090171
+Iran,Iran,B,AFC,10,Karim Ansarifard,FW,1990-04-03,Ardabil,Iran,No,38.25,48.3,64,17,Olympiacos,GRE,Q1367592
+Iran,Iran,B,AFC,11,Vahid Amiri,MF,1988-04-02,Borujerd,Iran,No,33.8972,48.7514,36,1,Persepolis,IRN,Q17385558
+Iran,Iran,B,AFC,12,Mohammad Rashid Mazaheri,GK,1989-05-18,Dogonbadan,Iran,No,30.3586,50.7981,3,0,Zob Ahan,IRN,Q6892319
+Iran,Iran,B,AFC,13,Mohammad Reza Khanzadeh,DF,1991-05-11,Tehran,Iran,No,35.6889,51.3897,11,1,Padideh,IRN,Q6892332
+Iran,Iran,B,AFC,14,Saman Ghoddos,MF,1993-09-06,Piranshahr Sugar Factory,Iran,No,,,8,1,Östersund,SWE,Q16632974
+Iran,Iran,B,AFC,15,Pejman Montazeri,DF,1983-09-06,Ahvaz,Iran,No,31.3189,48.6842,46,1,Esteghlal,IRN,Q7161009
+Iran,Iran,B,AFC,16,Reza Ghoochannejhad,FW,1987-09-20,Mashhad,Iran,No,36.2975,59.6059,43,17,Heerenveen,NED,Q2119310
+Iran,Iran,B,AFC,17,Mehdi Taremi,FW,1992-07-18,Bushehr,Iran,No,28.9689,50.8367,26,11,Al-Gharafa,QAT,Q17070837
+Iran,Iran,B,AFC,18,Alireza Jahanbakhsh,FW,1993-08-11,Qazvin,Iran,No,36.2854,50.0041,38,4,AZ,NED,Q4406552
+Iran,Iran,B,AFC,19,Majid Hosseini,DF,1996-06-20,Karaj,Iran,No,35.8328,50.9917,1,0,Esteghlal,IRN,Q18599504
+Iran,Iran,B,AFC,20,Sardar Azmoun,FW,1995-01-01,Gonbad-e Kavus,Iran,No,37.25,55.1672,33,23,Rubin Kazan,RUS,Q5298679
+Iran,Iran,B,AFC,21,Ashkan Dejagah,MF,1986-07-05,Tehran,Iran,No,35.6889,51.3897,46,9,Nottingham Forest,ENG,Q434136
+Iran,Iran,B,AFC,22,Amir Abedzadeh,GK,1993-04-26,Tehran,Iran,No,35.6889,51.3897,1,0,Marítimo,POR,Q4746512
+Iran,Iran,B,AFC,23,Ramin Rezaeian,DF,1990-03-21,Sari,Iran,No,36.5658,53.0597,28,2,Oostende,BEL,Q7289588
+Morocco,Morocco,B,CAF,1,Yassine Bounou,GK,1991-04-05,Montreal,Canada,Yes,45.5033,-73.5868,11,0,Girona,ESP,Q3571952
+Morocco,Morocco,B,CAF,2,Achraf Hakimi,DF,1998-11-04,Madrid,Spain,Yes,40.4169,-3.7033,10,1,Real Madrid,ESP,Q26932598
+Morocco,Morocco,B,CAF,3,Hamza Mendyl,DF,1997-10-21,Casablanca,Morocco,No,33.5992,-7.62,13,0,Lille,FRA,Q27174724
+Morocco,Morocco,B,CAF,4,Manuel da Costa,DF,1986-05-06,Saint-Max,France,Yes,48.7011,6.2067,28,1,İstanbul Başakşehir,TUR,Q540961
+Morocco,Morocco,B,CAF,5,Medhi Benatia,DF,1987-04-17,Courcouronnes,France,Yes,48.6181,2.4069,57,2,Juventus,ITA,Q462779
+Morocco,Morocco,B,CAF,6,Romain Saïss,DF,1990-03-26,Bourg-de-Péage,France,Yes,45.0378,5.05,24,1,Wolverhampton Wanderers,ENG,Q3440768
+Morocco,Morocco,B,CAF,7,Hakim Ziyech,MF,1993-03-19,Dronten,Netherlands,Yes,52.5242,5.7125,18,9,Ajax,NED,Q327456
+Morocco,Morocco,B,CAF,8,Karim El Ahmadi,MF,1985-01-27,Enschede,Netherlands,Yes,52.2225,6.8925,51,1,Feyenoord,NED,Q113246
+Morocco,Morocco,B,CAF,9,Ayoub El Kaabi,FW,1993-06-25,Casablanca,Morocco,No,33.5992,-7.62,10,11,RS Berkane,MAR,Q42948040
+Morocco,Morocco,B,CAF,10,Younès Belhanda,MF,1990-02-25,Avignon,France,Yes,43.9486,4.8083,47,5,Galatasaray,TUR,Q348266
+Morocco,Morocco,B,CAF,11,Fayçal Fajr,MF,1988-08-01,Rouen,France,Yes,49.4431,1.1025,23,2,Getafe,ESP,Q3067712
+Morocco,Morocco,B,CAF,12,Munir Mohamedi,GK,1989-05-10,Melilla,Spain,Yes,35.2825,-2.9475,27,0,Numancia,ESP,Q18062338
+Morocco,Morocco,B,CAF,13,Khalid Boutaïb,FW,1987-04-24,Bagnols-sur-Cèze,France,Yes,44.1625,4.62,18,7,Yeni Malatyaspor,TUR,Q10544544
+Morocco,Morocco,B,CAF,14,Mbark Boussoufa,MF,1984-08-15,Amsterdam,Netherlands,Yes,52.3667,4.8833,59,7,Al Jazira,UAE,Q570109
+Morocco,Morocco,B,CAF,15,Youssef Aït Bennasser,MF,1996-07-07,Toul,France,Yes,48.6761,5.8944,14,0,Caen,FRA,Q21620694
+Morocco,Morocco,B,CAF,16,Nordin Amrabat,MF,1987-03-31,Naarden,Netherlands,Yes,52.2953,5.1622,44,4,Leganés,ESP,Q374523
+Morocco,Morocco,B,CAF,17,Nabil Dirar,DF,1986-02-25,Casablanca,Morocco,No,33.5992,-7.62,34,3,Fenerbahçe,TUR,Q727417
+Morocco,Morocco,B,CAF,18,Amine Harit,MF,1997-06-18,Pontoise,France,Yes,49.0508,2.1008,6,0,Schalke 04,GER,Q26034345
+Morocco,Morocco,B,CAF,19,Youssef En-Nesyri,FW,1997-06-01,Fez,Morocco,No,34.0433,-5.0033,16,2,Málaga,ESP,Q26262219
+Morocco,Morocco,B,CAF,20,Aziz Bouhaddouz,FW,1987-03-30,Berkane,Morocco,No,34.9167,-2.3167,15,3,FC St. Pauli,GER,Q793852
+Morocco,Morocco,B,CAF,21,Sofyan Amrabat,MF,1996-08-21,Huizen,Netherlands,Yes,52.2994,5.2531,6,0,Feyenoord,NED,Q18428483
+Morocco,Morocco,B,CAF,22,Ahmed Reda Tagnaouti,GK,1996-04-05,Fez,Morocco,No,34.0433,-5.0033,2,0,IR Tanger,MAR,Q28529932
+Morocco,Morocco,B,CAF,23,Mehdi Carcela,MF,1989-07-01,Liège,Belgium,Yes,50.6397,5.5706,20,1,Standard Liège,BEL,Q552347
+Portugal,Portugal,B,UEFA,1,Rui Patrício,GK,1988-02-15,Marrazes,Portugal,No,39.7653,-8.8078,69,0,Sporting CP,POR,Q294980
+Portugal,Portugal,B,UEFA,2,Bruno Alves,DF,1981-11-27,Póvoa de Varzim,Portugal,No,41.3916,-8.7571,96,11,Rangers,SCO,Q193000
+Portugal,Portugal,B,UEFA,3,Pepe,DF,1983-02-26,Maceió,Brazil,Yes,-9.6658,-35.735,95,5,Beşiktaş,TUR,Q485697
+Portugal,Portugal,B,UEFA,4,Manuel Fernandes,MF,1986-02-05,Amadora,Portugal,No,38.75,-9.2333,14,3,Lokomotiv Moscow,RUS,Q297845
+Portugal,Portugal,B,UEFA,5,Raphaël Guerreiro,DF,1993-12-22,Le Blanc-Mesnil,France,Yes,48.9386,2.4611,24,2,Borussia Dortmund,GER,Q4241680
+Portugal,Portugal,B,UEFA,6,José Fonte,DF,1983-12-22,Penafiel,Portugal,No,41.2,-8.2833,31,0,Dalian Yifang,CHN,Q2736254
+Portugal,Portugal,B,UEFA,7,Cristiano Ronaldo,FW,1985-02-05,Hospital Dr. Nélio Mendonça,Portugal,No,32.6484,-16.924,150,81,Real Madrid,ESP,Q11571
+Portugal,Portugal,B,UEFA,8,João Moutinho,MF,1986-09-08,Portimão,Portugal,No,37.1333,-8.5333,110,7,Monaco,FRA,Q222151
+Portugal,Portugal,B,UEFA,9,André Silva,FW,1995-11-06,Baguim do Monte,Portugal,No,41.1903,-8.5346,23,12,Milan,ITA,Q15113616
+Portugal,Portugal,B,UEFA,10,João Mário,MF,1993-01-19,Porto,Portugal,No,41.15,-8.6108,36,2,West Ham United,ENG,Q6298271
+Portugal,Portugal,B,UEFA,11,Bernardo Silva,MF,1994-08-10,Lisbon,Portugal,No,38.708,-9.139,25,2,Manchester City,ENG,Q15521306
+Portugal,Portugal,B,UEFA,12,Anthony Lopes,GK,1990-10-01,Givors,France,Yes,45.5906,4.7689,7,0,Lyon,FRA,Q1392235
+Portugal,Portugal,B,UEFA,13,Rúben Dias,DF,1997-05-14,Amadora,Portugal,No,38.75,-9.2333,1,0,Benfica,POR,Q21621168
+Portugal,Portugal,B,UEFA,14,William Carvalho,MF,1992-04-07,Luanda,Angola,Yes,-8.815,13.23,43,2,Sporting CP,POR,Q304416
+Portugal,Portugal,B,UEFA,15,Ricardo Pereira,DF,1993-10-06,Lisbon,Portugal,No,38.708,-9.139,4,0,Porto,POR,Q3718523
+Portugal,Portugal,B,UEFA,16,Bruno Fernandes,MF,1994-09-08,Maia,Portugal,No,41.2333,-8.6167,6,1,Sporting CP,POR,Q4979316
+Portugal,Portugal,B,UEFA,17,Gonçalo Guedes,FW,1996-11-29,Benavente,Portugal,No,38.9833,-8.8167,10,3,Valencia,ESP,Q16729477
+Portugal,Portugal,B,UEFA,18,Gelson Martins,FW,1995-05-11,Praia,Cape Verde,Yes,14.9177,-23.5092,18,0,Sporting CP,POR,Q17560793
+Portugal,Portugal,B,UEFA,19,Mário Rui,DF,1991-05-27,Sines,Portugal,No,37.9547,-8.8642,4,0,Napoli,ITA,Q3869208
+Portugal,Portugal,B,UEFA,20,Ricardo Quaresma,FW,1983-09-26,Lisbon,Portugal,No,38.708,-9.139,77,9,Beşiktaş,TUR,Q188241
+Portugal,Portugal,B,UEFA,21,Cédric,DF,1991-08-31,Singen,Germany,Yes,47.7628,8.84,29,1,Southampton,ENG,Q481330
+Portugal,Portugal,B,UEFA,22,Beto,GK,1982-05-01,Lisbon,Portugal,No,38.708,-9.139,14,0,Göztepe,TUR,Q313955
+Portugal,Portugal,B,UEFA,23,Adrien Silva,MF,1989-03-15,Angoulême,France,Yes,45.6494,0.1594,23,1,Leicester City,ENG,Q2724855
+Spain,Spain,B,UEFA,1,David de Gea,GK,1990-11-07,Madrid,Spain,No,40.4169,-3.7033,29,0,Manchester United,ENG,Q150268
+Spain,Spain,B,UEFA,2,Dani Carvajal,DF,1992-01-11,Leganés,Spain,No,40.3282,-3.7654,15,0,Real Madrid,ESP,Q127452
+Spain,Spain,B,UEFA,3,Gerard Piqué,DF,1987-02-02,Barcelona,Spain,No,41.3825,2.1769,98,5,Barcelona,ESP,Q17507
+Spain,Spain,B,UEFA,4,Nacho,DF,1990-01-18,Alcalá de Henares,Spain,No,40.4818,-3.3643,17,0,Real Madrid,ESP,Q503137
+Spain,Spain,B,UEFA,5,Sergio Busquets,MF,1988-07-16,Sabadell,Spain,No,41.5483,2.1075,103,2,Barcelona,ESP,Q49704
+Spain,Spain,B,UEFA,6,Andrés Iniesta,MF,1984-05-11,Fuentealbilla,Spain,No,39.2677,-1.5488,127,14,Barcelona,ESP,Q43729
+Spain,Spain,B,UEFA,7,Saúl,MF,1994-11-21,Elche,Spain,No,38.2669,-0.6983,10,0,Atlético Madrid,ESP,Q912172
+Spain,Spain,B,UEFA,8,Koke,MF,1992-01-08,Madrid,Spain,No,40.4169,-3.7033,40,0,Atlético Madrid,ESP,Q276091
+Spain,Spain,B,UEFA,9,Rodrigo,FW,1991-03-06,Rio de Janeiro,Brazil,Yes,-22.9111,-43.2056,6,2,Valencia,ESP,Q376394
+Spain,Spain,B,UEFA,10,Thiago,MF,1991-04-11,San Pietro Vernotico,Italy,Yes,40.5116,18.0143,29,2,Bayern Munich,GER,Q17493
+Spain,Spain,B,UEFA,11,Lucas Vázquez,FW,1991-07-01,Curtis,Spain,No,43.1392,-8.0356,7,0,Real Madrid,ESP,Q5981954
+Spain,Spain,B,UEFA,12,Álvaro Odriozola,DF,1995-12-14,San Sebastián,Spain,No,43.32,-1.98,4,1,Real Sociedad,ESP,Q19948076
+Spain,Spain,B,UEFA,13,Kepa Arrizabalaga,GK,1994-10-03,Ondarroa,Spain,No,43.3219,-2.4194,1,0,Athletic Bilbao,ESP,Q3195361
+Spain,Spain,B,UEFA,14,César Azpilicueta,DF,1989-08-28,Zizur Mayor/Zizur Nagusia,Spain,No,42.7867,-1.6908,22,0,Chelsea,ENG,Q294806
+Spain,Spain,B,UEFA,15,Sergio Ramos,DF,1986-03-30,Camas,Spain,No,37.402,-6.0332,152,13,Real Madrid,ESP,Q483309
+Spain,Spain,B,UEFA,16,Nacho Monreal,DF,1986-02-26,Pamplona,Spain,No,42.8167,-1.65,22,1,Arsenal,ENG,Q342219
+Spain,Spain,B,UEFA,17,Iago Aspas,FW,1987-08-01,Moaña,Spain,No,42.3072,-8.7375,10,5,Celta Vigo,ESP,Q26380
+Spain,Spain,B,UEFA,18,Jordi Alba,DF,1989-03-21,L'Hospitalet de Llobregat,Spain,No,41.3589,2.0992,62,8,Barcelona,ESP,Q187159
+Spain,Spain,B,UEFA,19,Diego Costa,FW,1988-10-07,Lagarto,Brazil,Yes,-10.9169,-37.65,20,7,Atlético Madrid,ESP,Q459707
+Spain,Spain,B,UEFA,20,Marco Asensio,MF,1996-01-21,Calvià,Spain,No,39.5667,2.5167,12,0,Real Madrid,ESP,Q16148978
+Spain,Spain,B,UEFA,21,David Silva,FW,1986-01-08,Arguineguín,Spain,No,27.7622,-15.6836,121,35,Manchester City,ENG,Q161069
+Spain,Spain,B,UEFA,22,Isco,MF,1992-04-21,Benalmádena,Spain,No,36.5969,-4.5535,28,10,Real Madrid,ESP,Q80892
+Spain,Spain,B,UEFA,23,Pepe Reina,GK,1982-08-31,Madrid,Spain,No,40.4169,-3.7033,36,0,Napoli,ITA,Q163666
+Australia,Australia,C,AFC,1,Mathew Ryan,GK,1992-04-08,Plumpton,Australia,No,-33.7567,150.8428,44,0,Brighton & Hove Albion,ENG,Q1587689
+Australia,Australia,C,AFC,2,Miloš Degenek,DF,1994-04-28,Knin,Croatia,Yes,44.0333,16.1833,18,0,Yokohama F. Marinos,JPN,Q14309492
+Australia,Australia,C,AFC,3,James Meredith,DF,1988-04-05,Albury,Australia,No,-36.0733,146.9144,2,0,Millwall,ENG,Q6139655
+Australia,Australia,C,AFC,4,Tim Cahill,FW,1979-12-06,Sydney,Australia,No,-33.8678,151.21,106,50,Millwall,ENG,Q187238
+Australia,Australia,C,AFC,5,Mark Milligan,DF,1985-08-04,Sydney,Australia,No,-33.8678,151.21,71,6,Al Ahli,KSA,Q247965
+Australia,Australia,C,AFC,6,Matthew Jurman,DF,1989-12-08,Wollongong,Australia,No,-34.4331,150.8831,4,0,Suwon Samsung Bluewings,KOR,Q1909546
+Australia,Australia,C,AFC,7,Mathew Leckie,FW,1991-02-04,Melbourne,Australia,No,-37.8142,144.9631,53,8,Hertha BSC,GER,Q176304
+Australia,Australia,C,AFC,8,Massimo Luongo,MF,1992-09-25,Sydney,Australia,No,-33.8678,151.21,36,5,Queens Park Rangers,ENG,Q6784737
+Australia,Australia,C,AFC,9,Tomi Juric,FW,1991-07-22,Sydney,Australia,No,-33.8678,151.21,35,8,Luzern,SUI,Q7818846
+Australia,Australia,C,AFC,10,Robbie Kruse,FW,1988-10-05,Brisbane,Australia,No,-27.4678,153.0278,64,5,VfL Bochum,GER,Q1356772
+Australia,Australia,C,AFC,11,Andrew Nabbout,FW,1992-12-17,Melbourne,Australia,No,-37.8142,144.9631,4,1,Urawa Red Diamonds,JPN,Q24237
+Australia,Australia,C,AFC,12,Brad Jones,GK,1982-03-19,Armadale,Australia,No,-32.153,116.015,6,0,Feyenoord,NED,Q299228
+Australia,Australia,C,AFC,13,Aaron Mooy,MF,1990-09-15,Sydney,Australia,No,-33.8678,151.21,34,5,Huddersfield Town,ENG,Q478941
+Australia,Australia,C,AFC,14,Jamie Maclaren,FW,1993-07-29,Sunbury,Australia,No,-37.5811,144.714,6,0,Hibernian,SCO,Q16235593
+Australia,Australia,C,AFC,15,Mile Jedinak,MF,1984-08-03,Sydney,Australia,No,-33.8678,151.21,76,18,Aston Villa,ENG,Q321330
+Australia,Australia,C,AFC,16,Aziz Behich,DF,1990-12-16,Moonee Ponds,Australia,No,-37.765,144.92,23,2,Bursaspor,TUR,Q2947963
+Australia,Australia,C,AFC,17,Daniel Arzani,FW,1999-01-04,Khorramabad,Iran,Yes,33.4667,48.35,2,1,Melbourne City,AUS,Q27663373
+Australia,Australia,C,AFC,18,Danny Vukovic,GK,1985-03-27,Sydney,Australia,No,-33.8678,151.21,1,0,Genk,BEL,Q942164
+Australia,Australia,C,AFC,19,Josh Risdon,DF,1992-07-27,Bunbury,Australia,No,-33.3272,115.6369,8,0,Western Sydney Wanderers,AUS,Q6290158
+Australia,Australia,C,AFC,20,Trent Sainsbury,DF,1992-01-05,Perth,Australia,No,-31.9558,115.8597,35,3,Grasshopper,SUI,Q3998301
+Australia,Australia,C,AFC,21,Dimitri Petratos,FW,1992-11-10,Sydney,Australia,No,-33.8678,151.21,2,0,Newcastle Jets,AUS,Q3707756
+Australia,Australia,C,AFC,22,Jackson Irvine,MF,1993-03-07,Melbourne,Australia,No,-37.8142,144.9631,19,2,Hull City,ENG,Q10544594
+Australia,Australia,C,AFC,23,Tom Rogic,MF,1992-12-16,Griffith,Australia,No,-34.2817,146.0344,37,7,Celtic,SCO,Q3391097
+Denmark,Denmark,C,UEFA,1,Kasper Schmeichel,GK,1986-11-05,Copenhagen,Denmark,No,55.6761,12.5689,35,0,Leicester City,ENG,Q295797
+Denmark,Denmark,C,UEFA,2,Michael Krohn-Dehli,MF,1983-06-06,Copenhagen,Denmark,No,55.6761,12.5689,59,6,Deportivo La Coruña,ESP,Q221570
+Denmark,Denmark,C,UEFA,3,Jannik Vestergaard,DF,1992-08-03,Copenhagen,Denmark,No,55.6761,12.5689,16,1,Borussia Mönchengladbach,GER,Q66358
+Denmark,Denmark,C,UEFA,4,Simon Kjær,DF,1989-03-26,Horsens,Denmark,No,55.8619,9.8519,78,3,Sevilla,ESP,Q208638
+Denmark,Denmark,C,UEFA,5,Jonas Knudsen,DF,1992-09-16,Esbjerg,Denmark,No,55.4708,8.4514,3,0,Ipswich Town,ENG,Q2106995
+Denmark,Denmark,C,UEFA,6,Andreas Christensen,DF,1996-04-10,Lillerød,Denmark,No,55.8708,12.356,16,1,Chelsea,ENG,Q16063229
+Denmark,Denmark,C,UEFA,7,William Kvist,MF,1985-02-24,Rønde,Denmark,No,56.3,10.4833,80,2,Copenhagen,DEN,Q298480
+Denmark,Denmark,C,UEFA,8,Thomas Delaney,MF,1991-09-03,Frederiksberg,Denmark,No,55.6779,12.5327,27,4,Werder Bremen,GER,Q961878
+Denmark,Denmark,C,UEFA,9,Nicolai Jørgensen,FW,1991-01-15,Ballerup,Denmark,No,55.7307,12.3617,31,8,Feyenoord,NED,Q924796
+Denmark,Denmark,C,UEFA,10,Christian Eriksen,MF,1992-02-14,Middelfart,Denmark,No,55.5058,9.7306,78,22,Tottenham Hotspur,ENG,Q294951
+Denmark,Denmark,C,UEFA,11,Martin Braithwaite,FW,1991-06-05,Esbjerg,Denmark,No,55.4708,8.4514,20,1,Bordeaux,FRA,Q2440999
+Denmark,Denmark,C,UEFA,12,Kasper Dolberg,FW,1997-10-06,Silkeborg,Denmark,No,56.1667,9.55,6,1,Ajax,NED,Q19973862
+Denmark,Denmark,C,UEFA,13,Mathias Jørgensen,DF,1990-04-23,Copenhagen,Denmark,No,55.6761,12.5689,12,0,Huddersfield Town,ENG,Q248938
+Denmark,Denmark,C,UEFA,14,Henrik Dalsgaard,DF,1989-07-27,Roum,Denmark,No,56.6056,9.5516,11,0,Brentford,ENG,Q429044
+Denmark,Denmark,C,UEFA,15,Viktor Fischer,FW,1994-06-09,Aarhus,Denmark,No,56.1564,10.2097,19,3,Copenhagen,DEN,Q74152
+Denmark,Denmark,C,UEFA,16,Jonas Lössl,GK,1989-02-01,Kolding,Denmark,No,55.4908,9.4722,1,0,Huddersfield Town,ENG,Q1670298
+Denmark,Denmark,C,UEFA,17,Jens Stryger Larsen,DF,1991-02-21,Sakskøbing,Denmark,No,54.7975,11.6364,13,1,Udinese,ITA,Q137369
+Denmark,Denmark,C,UEFA,18,Lukas Lerager,MF,1993-07-12,Gladsaxe,Denmark,No,55.7398,12.4738,4,0,Bordeaux,FRA,Q16064486
+Denmark,Denmark,C,UEFA,19,Lasse Schöne,MF,1986-05-27,Taastrup,Denmark,No,55.65,12.3,36,3,Ajax,NED,Q313112
+Denmark,Denmark,C,UEFA,20,Yussuf Poulsen,FW,1994-06-15,Copenhagen,Denmark,No,55.6761,12.5689,28,4,RB Leipzig,GER,Q759710
+Denmark,Denmark,C,UEFA,21,Andreas Cornelius,FW,1993-03-16,Copenhagen,Denmark,No,55.6761,12.5689,18,4,Atalanta,ITA,Q84077
+Denmark,Denmark,C,UEFA,22,Frederik Rønnow,GK,1992-08-04,Horsens,Denmark,No,55.8619,9.8519,6,0,Brøndby,DEN,Q5499311
+Denmark,Denmark,C,UEFA,23,Pione Sisto,FW,1995-02-04,Kampala,Uganda,Yes,0.3136,32.5811,14,1,Celta Vigo,ESP,Q15060544
+France,France,C,UEFA,1,Hugo Lloris,GK,1986-12-26,Nice,France,No,43.7019,7.2683,98,0,Tottenham Hotspur,ENG,Q1907
+France,France,C,UEFA,2,Benjamin Pavard,DF,1996-03-28,Maubeuge,France,No,50.2769,3.9725,6,0,VfB Stuttgart,GER,Q19599124
+France,France,C,UEFA,3,Presnel Kimpembe,DF,1995-08-13,Beaumont-sur-Oise,France,No,49.1425,2.2864,2,0,Paris Saint-Germain,FRA,Q18325379
+France,France,C,UEFA,4,Raphaël Varane,DF,1993-04-25,Lille,France,No,50.6319,3.0575,42,2,Real Madrid,ESP,Q489039
+France,France,C,UEFA,5,Samuel Umtiti,DF,1993-11-14,Yaoundé,Cameroon,Yes,3.8578,11.5181,19,2,Barcelona,ESP,Q13308
+France,France,C,UEFA,6,Paul Pogba,MF,1993-03-15,Lagny-sur-Marne,France,No,48.8781,2.7067,54,9,Manchester United,ENG,Q129027
+France,France,C,UEFA,7,Antoine Griezmann,FW,1991-03-21,Mâcon,France,No,46.3067,4.8319,54,20,Atlético Madrid,ESP,Q455462
+France,France,C,UEFA,8,Thomas Lemar,FW,1995-11-12,Baie-Mahault,France,No,16.2675,-61.5869,12,3,Monaco,FRA,Q15081905
+France,France,C,UEFA,9,Olivier Giroud,FW,1986-09-30,Chambéry,France,No,45.5664,5.9208,74,31,Chelsea,ENG,Q1911
+France,France,C,UEFA,10,Kylian Mbappé,FW,1998-12-20,Bondy,France,No,48.9028,2.4836,15,4,Paris Saint-Germain,FRA,Q21621995
+France,France,C,UEFA,11,Ousmane Dembélé,FW,1997-05-15,Vernon,France,No,49.0917,1.485,12,2,Barcelona,ESP,Q20851003
+France,France,C,UEFA,12,Corentin Tolisso,MF,1994-08-03,Tarare,France,No,45.8961,4.4331,9,0,Bayern Munich,GER,Q15406583
+France,France,C,UEFA,13,N'Golo Kanté,MF,1991-03-29,Paris,France,No,48.8567,2.3522,24,1,Chelsea,ENG,Q16665941
+France,France,C,UEFA,14,Blaise Matuidi,MF,1987-04-09,Toulouse,France,No,43.6044,1.4433,67,9,Juventus,ITA,Q1921
+France,France,C,UEFA,15,Steven Nzonzi,MF,1988-12-15,La Garenne-Colombes,France,No,48.905,2.2436,4,0,Sevilla,ESP,Q442492
+France,France,C,UEFA,16,Steve Mandanda,GK,1985-03-28,Kinshasa,Democratic Republic of the Congo,Yes,-4.3219,15.3119,27,0,Marseille,FRA,Q1924
+France,France,C,UEFA,17,Adil Rami,DF,1985-12-27,Bastia,France,No,42.7,9.4494,35,1,Marseille,FRA,Q1909
+France,France,C,UEFA,18,Nabil Fekir,FW,1993-07-18,Lyon,France,No,45.7675,4.835,12,2,Lyon,FRA,Q14778629
+France,France,C,UEFA,19,Djibril Sidibé,DF,1992-07-29,Troyes,France,No,48.2989,4.0781,17,1,Monaco,FRA,Q66737676
+France,France,C,UEFA,20,Florian Thauvin,FW,1993-01-26,Orléans,France,No,47.9022,1.9042,4,0,Marseille,FRA,Q27476
+France,France,C,UEFA,21,Lucas Hernandez,DF,1996-02-14,Marseille,France,No,43.2967,5.3764,5,0,Atlético Madrid,ESP,Q18924954
+France,France,C,UEFA,22,Benjamin Mendy,DF,1994-07-17,Longjumeau,France,No,48.6969,2.2956,7,0,Manchester City,ENG,Q2896171
+France,France,C,UEFA,23,Alphonse Areola,GK,1993-02-27,Paris,France,No,48.8567,2.3522,0,0,Paris Saint-Germain,FRA,Q2839693
+Peru,Peru,C,CONMEBOL,1,Pedro Gallese,GK,1990-02-23,Lima,Peru,No,-12.06,-77.0375,38,0,Veracruz,MEX,Q6068856
+Peru,Peru,C,CONMEBOL,2,Alberto Rodríguez,DF,1984-03-31,Lima,Peru,No,-12.06,-77.0375,74,0,Atlético Junior,COL,Q552066
+Peru,Peru,C,CONMEBOL,3,Aldo Corzo,DF,1989-05-20,Lima,Peru,No,-12.06,-77.0375,26,0,Universitario,PER,Q2404255
+Peru,Peru,C,CONMEBOL,4,Anderson Santamaría,DF,1992-01-10,Santiago,Chile,Yes,-33.4375,-70.65,4,0,Puebla,MEX,Q5675034
+Peru,Peru,C,CONMEBOL,5,Miguel Araujo,DF,1994-10-24,Lima,Peru,No,-12.06,-77.0375,8,0,Alianza Lima,PER,Q3084025
+Peru,Peru,C,CONMEBOL,6,Miguel Trauco,DF,1992-08-25,Tarapoto,Peru,No,-6.4833,-76.3667,27,0,Flamengo,BRA,Q6844832
+Peru,Peru,C,CONMEBOL,7,Paolo Hurtado,MF,1990-07-27,Callao,Peru,No,-12.0522,-77.1392,33,3,Vitória de Guimarães,POR,Q2065564
+Peru,Peru,C,CONMEBOL,8,Christian Cueva,MF,1991-11-23,Trujillo,Peru,No,-8.1119,-79.0289,46,8,São Paulo,BRA,Q648744
+Peru,Peru,C,CONMEBOL,9,Paolo Guerrero,FW,1984-01-01,Lima,Peru,No,-12.06,-77.0375,88,34,Flamengo,BRA,Q156802
+Peru,Peru,C,CONMEBOL,10,Jefferson Farfán,FW,1984-10-26,Lima,Peru,No,-12.06,-77.0375,84,25,Lokomotiv Moscow,RUS,Q295311
+Peru,Peru,C,CONMEBOL,11,Raúl Ruidíaz,FW,1990-07-25,Lima,Peru,No,-12.06,-77.0375,30,4,Morelia,MEX,Q921992
+Peru,Peru,C,CONMEBOL,12,Carlos Cáceda,GK,1991-09-27,Lima,Peru,No,-12.06,-77.0375,6,0,Deportivo Municipal,PER,Q56790
+Peru,Peru,C,CONMEBOL,13,Renato Tapia,MF,1995-07-28,Lima,Peru,No,-12.06,-77.0375,33,3,Feyenoord,NED,Q5478192
+Peru,Peru,C,CONMEBOL,14,Andy Polo,MF,1994-09-29,Lima,Peru,No,-12.06,-77.0375,17,1,Portland Timbers,USA,Q527076
+Peru,Peru,C,CONMEBOL,15,Christian Ramos,DF,1988-11-04,Lima,Peru,No,-12.06,-77.0375,68,3,Veracruz,MEX,Q2480977
+Peru,Peru,C,CONMEBOL,16,Wilder Cartagena,MF,1994-09-23,Chincha Alta,Peru,No,-13.45,-76.1333,3,0,Veracruz,MEX,Q4144225
+Peru,Peru,C,CONMEBOL,17,Luis Advíncula,DF,1990-03-02,El Carmen District,Peru,No,-13.4998,-76.0575,67,0,Lobos BUAP,MEX,Q2655086
+Peru,Peru,C,CONMEBOL,18,André Carrillo,FW,1991-06-14,Lima,Peru,No,-12.06,-77.0375,46,5,Watford,ENG,Q1155889
+Peru,Peru,C,CONMEBOL,19,Yoshimar Yotún,MF,1990-04-07,Callao,Peru,No,-12.0522,-77.1392,74,2,Orlando City SC,USA,Q2467066
+Peru,Peru,C,CONMEBOL,20,Edison Flores,FW,1994-05-14,Lima,Peru,No,-12.06,-77.0375,30,9,AaB,DEN,Q525788
+Peru,Peru,C,CONMEBOL,21,José Carvallo,GK,1986-03-01,Lima,Peru,No,-12.06,-77.0375,6,0,UTC,PER,Q2307044
+Peru,Peru,C,CONMEBOL,22,Nilson Loyola,DF,1994-10-26,Lima,Peru,No,-12.06,-77.0375,3,0,Melgar,PER,Q27612633
+Peru,Peru,C,CONMEBOL,23,Pedro Aquino,MF,1995-04-13,Lima,Peru,No,-12.06,-77.0375,14,0,Lobos BUAP,MEX,Q9057343
+Argentina,Argentina,D,CONMEBOL,1,Nahuel Guzmán,GK,1986-02-10,Rosario,Argentina,No,-32.9575,-60.6394,6,0,Tigres UANL,MEX,Q3869949
+Argentina,Argentina,D,CONMEBOL,2,Gabriel Mercado,DF,1987-03-18,Puerto Madryn,Argentina,No,-42.773,-65.0366,20,3,Sevilla,ESP,Q1372491
+Argentina,Argentina,D,CONMEBOL,3,Nicolás Tagliafico,DF,1992-08-31,Rafael Calzada,Argentina,No,-34.7833,-58.3667,4,0,Ajax,NED,Q3876530
+Argentina,Argentina,D,CONMEBOL,4,Cristian Ansaldi,DF,1986-09-20,Rosario,Argentina,No,-32.9575,-60.6394,5,0,Torino,ITA,Q716089
+Argentina,Argentina,D,CONMEBOL,5,Lucas Biglia,MF,1986-01-30,Mercedes,Argentina,No,-34.65,-59.4333,57,1,Milan,ITA,Q436230
+Argentina,Argentina,D,CONMEBOL,6,Federico Fazio,DF,1987-03-17,Buenos Aires,Argentina,No,-34.5997,-58.3819,9,1,Roma,ITA,Q342350
+Argentina,Argentina,D,CONMEBOL,7,Éver Banega,MF,1988-06-29,Rosario,Argentina,No,-32.9575,-60.6394,62,6,Sevilla,ESP,Q19392
+Argentina,Argentina,D,CONMEBOL,8,Marcos Acuña,DF,1991-10-28,Zapala,Argentina,No,-38.9028,-70.065,10,0,Sporting CP,POR,Q17462635
+Argentina,Argentina,D,CONMEBOL,9,Gonzalo Higuaín,FW,1987-12-10,Brest,France,Yes,48.3906,-4.4861,71,31,Juventus,ITA,Q483846
+Argentina,Argentina,D,CONMEBOL,10,Lionel Messi,FW,1987-06-24,Rosario,Argentina,No,-32.9575,-60.6394,124,64,Barcelona,ESP,Q615
+Argentina,Argentina,D,CONMEBOL,11,Ángel Di María,MF,1988-02-14,Rosario,Argentina,No,-32.9575,-60.6394,94,19,Paris Saint-Germain,FRA,Q251683
+Argentina,Argentina,D,CONMEBOL,12,Franco Armani,GK,1986-10-16,Casilda,Argentina,No,-33.0442,-61.1681,0,0,River Plate,ARG,Q5484508
+Argentina,Argentina,D,CONMEBOL,13,Maximiliano Meza,MF,1992-12-15,Caá Catí,Argentina,No,-27.75,-57.6161,2,0,Independiente,ARG,Q16605653
+Argentina,Argentina,D,CONMEBOL,14,Javier Mascherano,DF,1984-06-08,San Lorenzo,Argentina,No,-32.75,-60.7333,143,3,Hebei China Fortune,CHN,Q161571
+Argentina,Argentina,D,CONMEBOL,15,Enzo Pérez,MF,1986-02-22,Maipú,Argentina,No,-32.9667,-68.75,23,1,River Plate,ARG,Q926353
+Argentina,Argentina,D,CONMEBOL,16,Marcos Rojo,DF,1990-03-20,La Plata,Argentina,No,-34.9333,-57.95,56,2,Manchester United,ENG,Q507890
+Argentina,Argentina,D,CONMEBOL,17,Nicolás Otamendi,DF,1988-02-12,Buenos Aires,Argentina,No,-34.5997,-58.3819,54,4,Manchester City,ENG,Q182063
+Argentina,Argentina,D,CONMEBOL,18,Eduardo Salvio,FW,1990-07-13,Avellaneda,Argentina,No,-34.6625,-58.3678,9,0,Benfica,POR,Q367644
+Argentina,Argentina,D,CONMEBOL,19,Sergio Agüero,FW,1988-06-02,Buenos Aires,Argentina,No,-34.5997,-58.3819,85,37,Manchester City,ENG,Q119562
+Argentina,Argentina,D,CONMEBOL,20,Giovani Lo Celso,MF,1996-04-09,Rosario,Argentina,No,-32.9575,-60.6394,5,0,Paris Saint-Germain,FRA,Q20743436
+Argentina,Argentina,D,CONMEBOL,21,Paulo Dybala,FW,1993-11-15,Laguna Larga,Argentina,No,-31.7764,-63.8011,12,0,Juventus,ITA,Q166317
+Argentina,Argentina,D,CONMEBOL,22,Cristian Pavón,MF,1996-01-21,Anisacate,Argentina,No,-31.7181,-64.4003,5,0,Boca Juniors,ARG,Q16553648
+Argentina,Argentina,D,CONMEBOL,23,Willy Caballero,GK,1981-09-28,Santa Elena,Argentina,No,-30.95,-59.8,3,0,Chelsea,ENG,Q441986
+Croatia,Croatia,D,UEFA,1,Dominik Livaković,GK,1995-01-09,Zadar,Croatia,No,44.1142,15.2275,1,0,Dinamo Zagreb,CRO,Q18207229
+Croatia,Croatia,D,UEFA,2,Šime Vrsaljko,DF,1992-01-10,Rijeka,Croatia,No,45.3333,14.4333,35,0,Atlético Madrid,ESP,Q391628
+Croatia,Croatia,D,UEFA,3,Ivan Strinić,DF,1987-07-17,Split,Croatia,No,43.51,16.44,43,0,Sampdoria,ITA,Q314083
+Croatia,Croatia,D,UEFA,4,Ivan Perišić,FW,1989-02-02,Split,Croatia,No,43.51,16.44,66,18,Inter Milan,ITA,Q161054
+Croatia,Croatia,D,UEFA,5,Vedran Ćorluka,DF,1986-02-05,"Modran, Derventa",Bosnia and Herzegovina,Yes,44.9081,17.965,99,4,Lokomotiv Moscow,RUS,Q206306
+Croatia,Croatia,D,UEFA,6,Dejan Lovren,DF,1989-07-05,Zenica,Bosnia and Herzegovina,Yes,44.2017,17.9039,39,2,Liverpool,ENG,Q349125
+Croatia,Croatia,D,UEFA,7,Ivan Rakitić,MF,1988-03-10,Möhlin,Switzerland,Yes,47.5583,7.8458,92,14,Barcelona,ESP,Q115453
+Croatia,Croatia,D,UEFA,8,Mateo Kovačić,MF,1994-05-06,Linz,Austria,Yes,48.3058,14.2864,41,1,Real Madrid,ESP,Q701297
+Croatia,Croatia,D,UEFA,9,Andrej Kramarić,FW,1991-06-19,Zagreb,Croatia,No,45.8131,15.9772,31,9,TSG Hoffenheim,GER,Q502898
+Croatia,Croatia,D,UEFA,10,Luka Modrić,MF,1985-09-09,Zadar,Croatia,No,44.1142,15.2275,106,12,Real Madrid,ESP,Q483837
+Croatia,Croatia,D,UEFA,11,Marcelo Brozović,MF,1992-11-16,Zagreb,Croatia,No,45.8131,15.9772,35,6,Inter Milan,ITA,Q3845710
+Croatia,Croatia,D,UEFA,12,Lovre Kalinić,GK,1990-04-03,Split,Croatia,No,43.51,16.44,11,0,Gent,BEL,Q10512869
+Croatia,Croatia,D,UEFA,13,Tin Jedvaj,DF,1995-11-28,Zagreb,Croatia,No,45.8131,15.9772,12,0,Bayer Leverkusen,GER,Q7807765
+Croatia,Croatia,D,UEFA,14,Filip Bradarić,MF,1992-01-11,Split,Croatia,No,43.51,16.44,4,0,Rijeka,CRO,Q16115059
+Croatia,Croatia,D,UEFA,15,Duje Ćaleta-Car,DF,1996-09-17,Šibenik,Croatia,No,43.7339,15.8956,1,0,Red Bull Salzburg,AUT,Q17612806
+Croatia,Croatia,D,UEFA,16,Nikola Kalinić,FW,1988-01-05,Solin,Croatia,No,43.5317,16.4947,42,15,Milan,ITA,Q311368
+Croatia,Croatia,D,UEFA,17,Mario Mandžukić,FW,1986-05-21,Slavonski Brod,Croatia,No,45.1553,18.0144,83,30,Juventus,ITA,Q187171
+Croatia,Croatia,D,UEFA,18,Ante Rebić,FW,1993-09-21,Split,Croatia,No,43.51,16.44,16,1,Eintracht Frankfurt,GER,Q3209607
+Croatia,Croatia,D,UEFA,19,Milan Badelj,MF,1989-02-25,Gajnice,Croatia,No,45.8152,15.8758,38,1,Fiorentina,ITA,Q433120
+Croatia,Croatia,D,UEFA,20,Marko Pjaca,FW,1995-05-06,Zagreb,Croatia,No,45.8131,15.9772,16,1,Schalke 04,GER,Q15039855
+Croatia,Croatia,D,UEFA,21,Domagoj Vida,DF,1989-04-29,Osijek,Croatia,No,45.5603,18.6703,59,2,Beşiktaş,TUR,Q314227
+Croatia,Croatia,D,UEFA,22,Josip Pivarić,DF,1989-01-30,Zagreb,Croatia,No,45.8131,15.9772,19,0,Dynamo Kyiv,UKR,Q3508868
+Croatia,Croatia,D,UEFA,23,Danijel Subašić,GK,1984-10-27,Zadar,Croatia,No,44.1142,15.2275,38,0,Monaco,FRA,Q358075
+Iceland,Iceland,D,UEFA,1,Hannes Þór Halldórsson,GK,1984-04-27,Reykjavík,Iceland,No,64.1475,-21.935,49,0,Randers,DEN,Q2067320
+Iceland,Iceland,D,UEFA,2,Birkir Már Sævarsson,DF,1984-11-11,Reykjavík,Iceland,No,64.1475,-21.935,79,1,Valur,ISL,Q2602888
+Iceland,Iceland,D,UEFA,3,Samúel Friðjónsson,MF,1996-02-22,Reykjanesbær,Iceland,No,64.0011,-22.5519,4,0,Vålerenga,NOR,Q24701552
+Iceland,Iceland,D,UEFA,4,Albert Guðmundsson,MF,1997-06-15,Reykjavík,Iceland,No,64.1475,-21.935,5,3,PSV Eindhoven,NED,Q21171299
+Iceland,Iceland,D,UEFA,5,Sverrir Ingi Ingason,DF,1993-08-05,Kópavogur,Iceland,No,64.1119,-21.9,20,3,Rostov,RUS,Q16235064
+Iceland,Iceland,D,UEFA,6,Ragnar Sigurðsson,DF,1986-06-19,Reykjavík,Iceland,No,64.1475,-21.935,77,3,Rostov,RUS,Q760734
+Iceland,Iceland,D,UEFA,7,Jóhann Berg Guðmundsson,MF,1990-10-27,Reykjavík,Iceland,No,64.1475,-21.935,67,7,Burnley,ENG,Q170038
+Iceland,Iceland,D,UEFA,8,Birkir Bjarnason,MF,1988-05-27,Akureyri,Iceland,No,65.6835,-18.0878,67,9,Aston Villa,ENG,Q865680
+Iceland,Iceland,D,UEFA,9,Björn Bergmann Sigurðarson,FW,1991-02-26,Akranes,Iceland,No,64.3167,-22.1,12,1,Rostov,RUS,Q879557
+Iceland,Iceland,D,UEFA,10,Gylfi Sigurðsson,MF,1989-09-08,Reykjavík,Iceland,No,64.1475,-21.935,57,19,Everton,ENG,Q59105
+Iceland,Iceland,D,UEFA,11,Alfreð Finnbogason,FW,1989-02-01,Reykjavík,Iceland,No,64.1475,-21.935,47,13,FC Augsburg,GER,Q40771
+Iceland,Iceland,D,UEFA,12,Frederik Schram,GK,1995-01-19,Dragør,Denmark,Yes,55.5925,12.6722,4,0,Roskilde,DEN,Q18402437
+Iceland,Iceland,D,UEFA,13,Rúnar Alex Rúnarsson,GK,1995-02-18,Reykjavík,Iceland,No,64.1475,-21.935,3,0,Nordsjælland,DEN,Q17482506
+Iceland,Iceland,D,UEFA,14,Kári Árnason,DF,1982-10-13,Gothenburg,Sweden,Yes,57.7075,11.9675,67,5,Aberdeen,SCO,Q2718231
+Iceland,Iceland,D,UEFA,15,Hólmar Örn Eyjólfsson,DF,1990-08-06,Sauðárkrókur,Iceland,No,65.7461,-19.6394,10,1,Levski Sofia,BUL,Q939662
+Iceland,Iceland,D,UEFA,16,Ólafur Ingi Skúlason,MF,1983-04-01,Reykjavík,Iceland,No,64.1475,-21.935,36,1,Kardemir Karabükspor,TUR,Q293007
+Iceland,Iceland,D,UEFA,17,Aron Gunnarsson,MF,1989-04-22,Akureyri,Iceland,No,65.6835,-18.0878,77,2,Cardiff City,WAL,Q781755
+Iceland,Iceland,D,UEFA,18,Hörður Björgvin Magnússon,DF,1993-02-11,Reykjavík,Iceland,No,64.1475,-21.935,16,2,Bristol City,ENG,Q3788202
+Iceland,Iceland,D,UEFA,19,Rúrik Gíslason,MF,1988-02-25,Reykjavík,Iceland,No,64.1475,-21.935,47,3,SV Sandhausen,GER,Q686620
+Iceland,Iceland,D,UEFA,20,Emil Hallfreðsson,MF,1984-06-29,Hafnarfjörður,Iceland,No,64.0671,-21.9377,64,1,Udinese,ITA,Q2715111
+Iceland,Iceland,D,UEFA,21,Arnór Ingvi Traustason,MF,1993-04-30,Keflavík,Iceland,No,64.0011,-22.5533,19,5,Malmö FF,SWE,Q3623650
+Iceland,Iceland,D,UEFA,22,Jón Daði Böðvarsson,FW,1992-05-25,Selfoss,Iceland,No,63.9322,-21.0002,38,2,Reading,ENG,Q3811755
+Iceland,Iceland,D,UEFA,23,Ari Freyr Skúlason,DF,1987-05-14,Reykjavík,Iceland,No,64.1475,-21.935,56,0,Lokeren,BEL,Q2861144
+Nigeria,Nigeria,D,CAF,1,Ikechukwu Ezenwa,GK,1988-10-16,Yenegoa,Nigeria,No,4.925,6.2639,24,0,Enyimba,NGA,Q2604012
+Nigeria,Nigeria,D,CAF,2,Brian Idowu,DF,1992-05-18,Saint Petersburg,Russia,Yes,59.95,30.3167,5,1,Amkar Perm,RUS,Q4197956
+Nigeria,Nigeria,D,CAF,3,Elderson Echiéjilé,DF,1988-01-20,Benin City,Nigeria,No,6.3176,5.6145,62,3,Cercle Brugge,BEL,Q370568
+Nigeria,Nigeria,D,CAF,4,Wilfred Ndidi,MF,1996-12-16,Lagos,Nigeria,No,6.4561,3.3936,17,0,Leicester City,ENG,Q19587938
+Nigeria,Nigeria,D,CAF,5,William Troost-Ekong,DF,1993-09-01,Haarlem,Netherlands,Yes,52.3814,4.6356,22,1,Bursaspor,TUR,Q15884045
+Nigeria,Nigeria,D,CAF,6,Leon Balogun,DF,1988-06-28,Berlin,Germany,Yes,52.5167,13.3833,19,0,Mainz 05,GER,Q509422
+Nigeria,Nigeria,D,CAF,7,Ahmed Musa,FW,1992-10-14,Jos,Nigeria,No,9.9333,8.8833,72,13,CSKA Moscow,RUS,Q401418
+Nigeria,Nigeria,D,CAF,8,Peter Etebo,MF,1995-11-09,Lagos,Nigeria,No,6.4561,3.3936,14,1,Las Palmas,ESP,Q16733640
+Nigeria,Nigeria,D,CAF,9,Odion Ighalo,FW,1989-06-16,Lagos,Nigeria,No,6.4561,3.3936,19,4,Changchun Yatai,CHN,Q928969
+Nigeria,Nigeria,D,CAF,10,John Obi Mikel,MF,1987-04-22,Jos,Nigeria,No,9.9333,8.8833,85,6,Tianjin TEDA,CHN,Q166984
+Nigeria,Nigeria,D,CAF,11,Victor Moses,FW,1990-12-12,Lagos,Nigeria,No,6.4561,3.3936,34,11,Chelsea,ENG,Q295637
+Nigeria,Nigeria,D,CAF,12,Shehu Abdullahi,DF,1993-03-12,Sokoto,Nigeria,No,13.0622,5.2339,25,0,Bursaspor,TUR,Q15901384
+Nigeria,Nigeria,D,CAF,13,Simy,FW,1992-05-07,Onitsha,Nigeria,No,6.133,6.7924,2,0,Crotone,ITA,Q16762728
+Nigeria,Nigeria,D,CAF,14,Kelechi Iheanacho,FW,1996-03-10,Owerri,Nigeria,No,5.4833,7.0333,18,8,Leicester City,ENG,Q15506789
+Nigeria,Nigeria,D,CAF,15,Joel Obi,MF,1991-05-22,Lagos,Nigeria,No,6.4561,3.3936,17,0,Torino,ITA,Q326480
+Nigeria,Nigeria,D,CAF,16,Daniel Akpeyi,GK,1986-03-08,Nnewi,Nigeria,No,6.0105,6.9103,7,0,Chippa United,RSA,Q5216374
+Nigeria,Nigeria,D,CAF,17,Ogenyi Onazi,MF,1992-12-25,Jos,Nigeria,No,9.9333,8.8833,52,1,Trabzonspor,TUR,Q115879
+Nigeria,Nigeria,D,CAF,18,Alex Iwobi,FW,1996-05-03,Lagos,Nigeria,No,6.4561,3.3936,19,5,Arsenal,ENG,Q21091691
+Nigeria,Nigeria,D,CAF,19,John Ogu,MF,1988-04-20,Lagos,Nigeria,No,6.4561,3.3936,20,2,Hapoel Be'er Sheva,ISR,Q10470405
+Nigeria,Nigeria,D,CAF,20,Chidozie Awaziem,DF,1997-01-01,Enugu,Nigeria,No,6.4403,7.4942,4,0,Nantes,FRA,Q22958457
+Nigeria,Nigeria,D,CAF,21,Tyronne Ebuehi,DF,1995-12-16,Haarlem,Netherlands,Yes,52.3814,4.6356,7,0,ADO Den Haag,NED,Q17496848
+Nigeria,Nigeria,D,CAF,22,Kenneth Omeruo,DF,1993-10-17,Kaduna,Nigeria,No,10.5105,7.4165,39,0,Kasımpaşa,TUR,Q182041
+Nigeria,Nigeria,D,CAF,23,Francis Uzoho,GK,1998-10-28,Nwangele,Nigeria,No,5.7259,7.1194,6,0,Deportivo La Coruña,ESP,Q42213208
+Brazil,Brazil,E,CONMEBOL,1,Alisson Becker,GK,1992-10-02,Novo Hamburgo,Brazil,No,-29.6778,-51.1308,26,0,Roma,ITA,Q18237361
+Brazil,Brazil,E,CONMEBOL,2,Thiago Silva,DF,1984-09-22,Rio de Janeiro,Brazil,No,-22.9111,-43.2056,71,5,Paris Saint-Germain,FRA,Q210453
+Brazil,Brazil,E,CONMEBOL,3,Miranda,DF,1984-09-07,Paranavaí,Brazil,No,-23.0728,-52.465,47,2,Inter Milan,ITA,Q318119
+Brazil,Brazil,E,CONMEBOL,4,Pedro Geromel,DF,1985-09-21,São Paulo,Brazil,No,-23.5504,-46.6339,2,0,Grêmio,BRA,Q266410
+Brazil,Brazil,E,CONMEBOL,5,Casemiro,MF,1992-02-23,São José dos Campos,Brazil,No,-23.1789,-45.8869,24,0,Real Madrid,ESP,Q616664
+Brazil,Brazil,E,CONMEBOL,6,Filipe Luís,DF,1985-08-09,Jaraguá do Sul,Brazil,No,-26.4858,-49.0669,33,2,Atlético Madrid,ESP,Q350547
+Brazil,Brazil,E,CONMEBOL,7,Douglas Costa,FW,1990-09-14,Sapucaia do Sul,Brazil,No,-29.8389,-51.1439,25,3,Juventus,ITA,Q391680
+Brazil,Brazil,E,CONMEBOL,8,Renato Augusto,MF,1988-02-08,Rio de Janeiro,Brazil,No,-22.9111,-43.2056,28,5,Beijing Sinobo Guoan,CHN,Q357844
+Brazil,Brazil,E,CONMEBOL,9,Gabriel Jesus,FW,1997-04-03,São Paulo,Brazil,No,-23.5504,-46.6339,17,10,Manchester City,ENG,Q19708656
+Brazil,Brazil,E,CONMEBOL,10,Neymar,FW,1992-02-05,Mogi das Cruzes,Brazil,No,-23.5228,-46.1931,85,55,Paris Saint-Germain,FRA,Q142794
+Brazil,Brazil,E,CONMEBOL,11,Philippe Coutinho,MF,1992-06-12,Rio de Janeiro,Brazil,No,-22.9111,-43.2056,37,10,Barcelona,ESP,Q311872
+Brazil,Brazil,E,CONMEBOL,12,Marcelo,DF,1988-05-12,Rio de Janeiro,Brazil,No,-22.9111,-43.2056,54,6,Real Madrid,ESP,Q38136
+Brazil,Brazil,E,CONMEBOL,13,Marquinhos,DF,1994-05-14,São Paulo,Brazil,No,-23.5504,-46.6339,26,0,Paris Saint-Germain,FRA,Q39230
+Brazil,Brazil,E,CONMEBOL,14,Danilo,DF,1991-07-15,Bicas,Brazil,No,-21.725,-43.0589,18,0,Manchester City,ENG,Q437329
+Brazil,Brazil,E,CONMEBOL,15,Paulinho,MF,1988-07-25,São Paulo,Brazil,No,-23.5504,-46.6339,50,12,Barcelona,ESP,Q73082
+Brazil,Brazil,E,CONMEBOL,16,Cássio,GK,1987-06-06,Veranópolis,Brazil,No,-28.9358,-51.5489,1,0,Corinthians,BRA,Q920039
+Brazil,Brazil,E,CONMEBOL,17,Fernandinho,MF,1985-05-04,Londrina,Brazil,No,-23.31,-51.1628,44,2,Manchester City,ENG,Q459356
+Brazil,Brazil,E,CONMEBOL,18,Fred,MF,1993-03-05,Belo Horizonte,Brazil,No,-19.9281,-43.9419,8,0,Shakhtar Donetsk,UKR,Q965448
+Brazil,Brazil,E,CONMEBOL,19,Willian,MF,1988-08-09,Ribeirão Pires,Brazil,No,-23.7108,-46.4128,57,8,Chelsea,ENG,Q73480
+Brazil,Brazil,E,CONMEBOL,20,Roberto Firmino,FW,1991-10-02,Maceió,Brazil,No,-9.6658,-35.735,21,7,Liverpool,ENG,Q602525
+Brazil,Brazil,E,CONMEBOL,21,Taison,FW,1988-01-13,Pelotas,Brazil,No,-31.7719,-52.3428,8,1,Shakhtar Donetsk,UKR,Q303108
+Brazil,Brazil,E,CONMEBOL,22,Fagner,DF,1989-06-11,São Paulo,Brazil,No,-23.5504,-46.6339,4,0,Corinthians,BRA,Q932827
+Brazil,Brazil,E,CONMEBOL,23,Ederson,GK,1993-08-17,Osasco,Brazil,No,-23.5328,-46.7919,1,0,Manchester City,ENG,Q17074511
+Costa Rica,Costa Rica,E,CONCACAF,1,Keylor Navas,GK,1986-12-15,Cartago,Costa Rica,No,9.8643,-83.9207,81,0,Real Madrid,ESP,Q969423
+Costa Rica,Costa Rica,E,CONCACAF,2,Jhonny Acosta,DF,1983-07-21,Quesada,Costa Rica,No,10.3441,-84.4199,69,2,Águilas Doradas,COL,Q3808254
+Costa Rica,Costa Rica,E,CONCACAF,3,Giancarlo González,DF,1988-02-08,Desamparados,Costa Rica,No,9.8967,-84.0706,70,2,Bologna,ITA,Q3105178
+Costa Rica,Costa Rica,E,CONCACAF,4,Ian Smith,DF,1998-03-06,Guápiles,Costa Rica,No,10.207,-83.8581,4,0,Norrköping,SWE,Q29877016
+Costa Rica,Costa Rica,E,CONCACAF,5,Celso Borges,MF,1988-05-27,San José,Costa Rica,No,9.9327,-84.0796,113,21,Deportivo La Coruña,ESP,Q2208497
+Costa Rica,Costa Rica,E,CONCACAF,6,Óscar Duarte,DF,1989-06-03,Catarina,Nicaragua,Yes,11.9123,-86.0741,39,2,Espanyol,ESP,Q2063279
+Costa Rica,Costa Rica,E,CONCACAF,7,Christian Bolaños,MF,1984-05-17,Hatillo,Costa Rica,No,9.9187,-84.1033,81,6,Saprissa,CRC,Q361694
+Costa Rica,Costa Rica,E,CONCACAF,8,Bryan Oviedo,DF,1990-02-18,San José,Costa Rica,No,9.9327,-84.0796,44,1,Sunderland,ENG,Q325997
+Costa Rica,Costa Rica,E,CONCACAF,9,Daniel Colindres,MF,1985-01-10,Alajuela,Costa Rica,No,10.0165,-84.2139,11,0,Saprissa,CRC,Q5216833
+Costa Rica,Costa Rica,E,CONCACAF,10,Bryan Ruiz,MF,1985-08-18,San José,Costa Rica,No,9.9327,-84.0796,110,24,Sporting CP,POR,Q318383
+Costa Rica,Costa Rica,E,CONCACAF,11,Johan Venegas,FW,1988-11-27,Limón,Costa Rica,No,10.0022,-83.084,47,10,Saprissa,CRC,Q16302911
+Costa Rica,Costa Rica,E,CONCACAF,12,Joel Campbell,FW,1992-06-26,San José,Costa Rica,No,9.9327,-84.0796,77,15,Real Betis,ESP,Q356797
+Costa Rica,Costa Rica,E,CONCACAF,13,Rodney Wallace,MF,1988-06-17,San José,Costa Rica,No,9.9327,-84.0796,30,4,New York City FC,USA,Q514594
+Costa Rica,Costa Rica,E,CONCACAF,14,Randall Azofeifa,MF,1984-12-30,Anselmo Llorente,Costa Rica,No,9.956,-84.0698,58,3,Herediano,CRC,Q706582
+Costa Rica,Costa Rica,E,CONCACAF,15,Francisco Calvo,DF,1992-07-08,San José,Costa Rica,No,9.9327,-84.0796,38,4,Minnesota United FC,USA,Q1100867
+Costa Rica,Costa Rica,E,CONCACAF,16,Cristian Gamboa,DF,1989-10-24,Liberia,Costa Rica,No,10.6296,-85.4383,68,3,Celtic,SCO,Q577471
+Costa Rica,Costa Rica,E,CONCACAF,17,Yeltsin Tejeda,MF,1992-03-17,Limón,Costa Rica,No,10.0022,-83.084,51,0,Lausanne,SUI,Q4022676
+Costa Rica,Costa Rica,E,CONCACAF,18,Patrick Pemberton,GK,1982-04-24,Limón,Costa Rica,No,10.0022,-83.084,39,0,Alajuelense,CRC,Q7147457
+Costa Rica,Costa Rica,E,CONCACAF,19,Kendall Waston,DF,1988-01-01,Limón Province,Costa Rica,No,10.03,-83.22,26,3,Vancouver Whitecaps FC,CAN,Q5959005
+Costa Rica,Costa Rica,E,CONCACAF,20,David Guzmán,MF,1990-02-18,San José,Costa Rica,No,9.9327,-84.0796,43,0,Portland Timbers,USA,Q2063299
+Costa Rica,Costa Rica,E,CONCACAF,21,Marco Ureña,FW,1990-03-05,Palmichal,Costa Rica,No,9.8344,-84.1794,64,15,Los Angeles FC,USA,Q1511793
+Costa Rica,Costa Rica,E,CONCACAF,22,Kenner Gutiérrez,DF,1989-06-09,Poás Canton,Costa Rica,No,10.0833,-84.25,9,0,Alajuelense,CRC,Q16300975
+Costa Rica,Costa Rica,E,CONCACAF,23,Leonel Moreira,GK,1990-04-02,Heredia,Costa Rica,No,9.9984,-84.1171,9,0,Herediano,CRC,Q2057897
+Serbia,Serbia,E,UEFA,1,Vladimir Stojković,GK,1983-07-28,Loznica,Serbia,No,44.5333,19.2258,81,0,Partizan,SRB,Q215460
+Serbia,Serbia,E,UEFA,2,Antonio Rukavina,DF,1984-01-26,Belgrade,Serbia,No,44.8178,20.4569,47,0,Villarreal,ESP,Q321567
+Serbia,Serbia,E,UEFA,3,Duško Tošić,DF,1985-01-19,Zrenjanin,Serbia,No,45.3778,20.3861,24,1,Beşiktaş,TUR,Q350607
+Serbia,Serbia,E,UEFA,4,Luka Milivojević,MF,1991-04-07,Kragujevac,Serbia,No,44.0101,20.9172,28,1,Crystal Palace,ENG,Q3702687
+Serbia,Serbia,E,UEFA,5,Uroš Spajić,DF,1993-02-13,Belgrade,Serbia,No,44.8178,20.4569,5,0,Anderlecht,BEL,Q7901084
+Serbia,Serbia,E,UEFA,6,Branislav Ivanović,DF,1984-02-22,Sremska Mitrovica,Serbia,No,44.9664,19.6101,103,13,Zenit Saint Petersburg,RUS,Q181921
+Serbia,Serbia,E,UEFA,7,Andrija Živković,MF,1996-07-11,Niš,Serbia,No,43.3192,21.8961,10,0,Benfica,POR,Q12808967
+Serbia,Serbia,E,UEFA,8,Aleksandar Prijović,FW,1990-04-21,St. Gallen,Switzerland,Yes,47.4233,9.3772,9,1,PAOK,GRE,Q670941
+Serbia,Serbia,E,UEFA,9,Aleksandar Mitrović,FW,1994-09-16,Smederevo,Serbia,No,44.6633,20.9289,37,16,Fulham,ENG,Q84086
+Serbia,Serbia,E,UEFA,10,Dušan Tadić,MF,1988-11-20,Bačka Topola,Serbia,No,45.8089,19.635,53,13,Southampton,ENG,Q713895
+Serbia,Serbia,E,UEFA,11,Aleksandar Kolarov,DF,1985-11-10,Zemun,Serbia,No,44.85,20.4,76,10,Roma,ITA,Q211451
+Serbia,Serbia,E,UEFA,12,Predrag Rajković,GK,1995-10-31,Negotin,Serbia,No,44.2167,22.5167,8,0,Maccabi Tel Aviv,ISR,Q10556299
+Serbia,Serbia,E,UEFA,13,Miloš Veljković,DF,1995-09-26,Belgrade,Serbia,No,44.8178,20.4569,2,0,Werder Bremen,GER,Q16237064
+Serbia,Serbia,E,UEFA,14,Milan Rodić,DF,1991-04-02,Drvar,Bosnia and Herzegovina,Yes,44.3742,16.3844,1,0,Red Star Belgrade,SRB,Q4018332
+Serbia,Serbia,E,UEFA,15,Nikola Milenković,DF,1997-10-12,Belgrade,Serbia,No,44.8178,20.4569,3,0,Fiorentina,ITA,Q23887939
+Serbia,Serbia,E,UEFA,16,Marko Grujić,MF,1996-04-13,Belgrade,Serbia,No,44.8178,20.4569,8,0,Cardiff City,WAL,Q16239548
+Serbia,Serbia,E,UEFA,17,Filip Kostić,MF,1992-11-01,Kragujevac,Serbia,No,44.0101,20.9172,23,2,Hamburger SV,GER,Q249198
+Serbia,Serbia,E,UEFA,18,Nemanja Radonjić,FW,1996-02-15,Niš,Serbia,No,43.3192,21.8961,3,0,Red Star Belgrade,SRB,Q23771922
+Serbia,Serbia,E,UEFA,19,Luka Jović,FW,1997-12-23,Loznica,Serbia,No,44.5333,19.2258,1,0,Eintracht Frankfurt,GER,Q16979983
+Serbia,Serbia,E,UEFA,20,Sergej Milinković-Savić,MF,1995-02-27,Lleida,Spain,Yes,41.6167,0.6333,4,0,Lazio,ITA,Q15673000
+Serbia,Serbia,E,UEFA,21,Nemanja Matić,MF,1988-08-01,Šabac,Serbia,No,44.7558,19.6939,40,2,Manchester United,ENG,Q297603
+Serbia,Serbia,E,UEFA,22,Adem Ljajić,MF,1991-09-29,Novi Pazar,Serbia,No,43.15,20.5167,29,6,Torino,ITA,Q315282
+Serbia,Serbia,E,UEFA,23,Marko Dmitrović,GK,1992-01-24,Subotica,Serbia,No,46.1002,19.6653,2,0,Eibar,ESP,Q4162928
+Switzerland,Switzerland,E,UEFA,1,Yann Sommer,GK,1988-12-17,Morges,Switzerland,No,46.5094,6.4986,35,0,Borussia Mönchengladbach,GER,Q667596
+Switzerland,Switzerland,E,UEFA,2,Stephan Lichtsteiner,DF,1984-01-16,Adligenswil,Switzerland,No,47.0706,8.365,100,8,Juventus,ITA,Q208586
+Switzerland,Switzerland,E,UEFA,3,François Moubandje,DF,1990-06-21,Douala,Cameroon,Yes,4.05,9.7,18,0,Toulouse,FRA,Q3085424
+Switzerland,Switzerland,E,UEFA,4,Nico Elvedi,DF,1996-09-30,Zurich,Switzerland,No,47.3744,8.5411,6,0,Borussia Mönchengladbach,GER,Q18637339
+Switzerland,Switzerland,E,UEFA,5,Manuel Akanji,DF,1995-07-19,Neftenbach,Switzerland,No,47.5283,8.6681,7,0,Borussia Dortmund,GER,Q19938984
+Switzerland,Switzerland,E,UEFA,6,Michael Lang,DF,1991-02-08,Egnach,Switzerland,No,47.5268,9.3649,24,2,Basel,SUI,Q679530
+Switzerland,Switzerland,E,UEFA,7,Breel Embolo,FW,1997-02-14,Yaoundé,Cameroon,Yes,3.8578,11.5181,25,3,Schalke 04,GER,Q15956282
+Switzerland,Switzerland,E,UEFA,8,Remo Freuler,MF,1992-04-15,Ennenda,Switzerland,No,47.0336,9.0775,10,0,Atalanta,ITA,Q16595441
+Switzerland,Switzerland,E,UEFA,9,Haris Seferovic,FW,1992-02-22,Sursee,Switzerland,No,47.1742,8.1081,51,12,Benfica,POR,Q283762
+Switzerland,Switzerland,E,UEFA,10,Granit Xhaka,MF,1992-09-27,Basel,Switzerland,No,47.5581,7.5878,62,9,Arsenal,ENG,Q514427
+Switzerland,Switzerland,E,UEFA,11,Valon Behrami,MF,1985-04-19,Mitrovica,Kosovo,Yes,42.8833,20.8667,79,2,Udinese,ITA,Q217389
+Switzerland,Switzerland,E,UEFA,12,Yvon Mvogo,GK,1994-06-06,Yaoundé,Cameroon,Yes,3.8578,11.5181,0,0,RB Leipzig,GER,Q16236380
+Switzerland,Switzerland,E,UEFA,13,Ricardo Rodriguez,DF,1992-08-25,Zurich,Switzerland,No,47.3744,8.5411,53,5,Milan,ITA,Q666506
+Switzerland,Switzerland,E,UEFA,14,Steven Zuber,MF,1991-08-17,Winterthur,Switzerland,No,47.4992,8.7267,12,3,TSG Hoffenheim,GER,Q673702
+Switzerland,Switzerland,E,UEFA,15,Blerim Džemaili,MF,1986-04-12,Tetovo,North Macedonia,Yes,42.0103,20.9714,65,9,Bologna,ITA,Q253348
+Switzerland,Switzerland,E,UEFA,16,Gelson Fernandes,MF,1986-09-02,Praia,Cape Verde,Yes,14.9177,-23.5092,67,2,Eintracht Frankfurt,GER,Q213095
+Switzerland,Switzerland,E,UEFA,17,Denis Zakaria,MF,1996-11-20,Geneva,Switzerland,No,46.2,6.15,10,0,Borussia Mönchengladbach,GER,Q21066260
+Switzerland,Switzerland,E,UEFA,18,Mario Gavranović,FW,1989-11-24,Lugano,Switzerland,No,46.0103,8.9625,14,5,Dinamo Zagreb,CRO,Q459184
+Switzerland,Switzerland,E,UEFA,19,Josip Drmić,FW,1992-08-08,Lachen,Switzerland,No,47.1911,8.8567,29,9,Borussia Mönchengladbach,GER,Q2420047
+Switzerland,Switzerland,E,UEFA,20,Johan Djourou,DF,1987-01-18,Abidjan,Ivory Coast,Yes,5.3364,-4.0267,74,2,Antalyaspor,TUR,Q215770
+Switzerland,Switzerland,E,UEFA,21,Roman Bürki,GK,1990-11-14,Münsingen,Switzerland,No,46.873,7.561,9,0,Borussia Dortmund,GER,Q524870
+Switzerland,Switzerland,E,UEFA,22,Fabian Schär,DF,1991-12-20,Wil,Switzerland,No,47.4664,9.0497,39,7,Deportivo La Coruña,ESP,Q673691
+Switzerland,Switzerland,E,UEFA,23,Xherdan Shaqiri,MF,1991-10-10,Gjilan,Kosovo,Yes,42.4667,21.4667,70,20,Stoke City,ENG,Q252190
+Germany,Germany,F,UEFA,1,Manuel Neuer,GK,1986-03-27,Gelsenkirchen,Germany,No,51.5103,7.0942,76,0,Bayern Munich,GER,Q107365
+Germany,Germany,F,UEFA,2,Marvin Plattenhardt,DF,1992-01-26,Filderstadt,Germany,No,48.6667,9.2167,6,0,Hertha BSC,GER,Q72214
+Germany,Germany,F,UEFA,3,Jonas Hector,DF,1990-05-27,Saarbrücken,Germany,No,49.2333,7.0,38,3,1. FC Köln,GER,Q994561
+Germany,Germany,F,UEFA,4,Matthias Ginter,DF,1994-01-19,Freiburg im Breisgau,Germany,No,47.995,7.85,18,0,Borussia Mönchengladbach,GER,Q129109
+Germany,Germany,F,UEFA,5,Mats Hummels,DF,1988-12-16,Bergisch Gladbach,Germany,No,50.9917,7.1367,64,5,Bayern Munich,GER,Q110053
+Germany,Germany,F,UEFA,6,Sami Khedira,MF,1987-04-04,Stuttgart,Germany,No,48.7775,9.18,75,7,Juventus,ITA,Q54094
+Germany,Germany,F,UEFA,7,Julian Draxler,MF,1993-09-20,Gladbeck,Germany,No,51.5713,6.9827,44,6,Paris Saint-Germain,FRA,Q315697
+Germany,Germany,F,UEFA,8,Toni Kroos,MF,1990-01-04,Greifswald,Germany,No,54.0833,13.3833,83,12,Real Madrid,ESP,Q131234
+Germany,Germany,F,UEFA,9,Timo Werner,FW,1996-03-06,Stuttgart,Germany,No,48.7775,9.18,14,8,RB Leipzig,GER,Q3529022
+Germany,Germany,F,UEFA,10,Mesut Özil,MF,1988-10-15,Gelsenkirchen,Germany,No,51.5103,7.0942,90,23,Arsenal,ENG,Q83488
+Germany,Germany,F,UEFA,11,Marco Reus,FW,1989-05-31,Dortmund,Germany,No,51.5139,7.4653,31,9,Borussia Dortmund,GER,Q152377
+Germany,Germany,F,UEFA,12,Kevin Trapp,GK,1990-07-08,Merzig,Germany,No,49.4422,6.6375,3,0,Paris Saint-Germain,FRA,Q118207
+Germany,Germany,F,UEFA,13,Thomas Müller,MF,1989-09-13,Weilheim in Oberbayern,Germany,No,47.8333,11.1333,91,38,Bayern Munich,GER,Q43666
+Germany,Germany,F,UEFA,14,Leon Goretzka,MF,1995-02-06,Bochum,Germany,No,51.4833,7.2167,15,6,Schalke 04,GER,Q520721
+Germany,Germany,F,UEFA,15,Niklas Süle,DF,1995-09-03,Frankfurt,Germany,No,50.1106,8.6822,11,0,Bayern Munich,GER,Q13365847
+Germany,Germany,F,UEFA,16,Antonio Rüdiger,DF,1993-03-03,Berlin,Germany,No,52.5167,13.3833,24,1,Chelsea,ENG,Q96755
+Germany,Germany,F,UEFA,17,Jérôme Boateng,DF,1988-09-03,West Berlin,Germany,No,52.5,13.28,71,1,Bayern Munich,GER,Q151260
+Germany,Germany,F,UEFA,18,Joshua Kimmich,DF,1995-02-08,Rottweil,Germany,No,48.1681,8.6247,29,3,Bayern Munich,GER,Q13865408
+Germany,Germany,F,UEFA,19,Sebastian Rudy,MF,1990-02-28,Villingen-Schwenningen,Germany,No,48.0632,8.493,25,1,Bayern Munich,GER,Q60315
+Germany,Germany,F,UEFA,20,Julian Brandt,MF,1996-05-02,Bremen,Germany,No,53.0758,8.8072,16,1,Bayer Leverkusen,GER,Q3189078
+Germany,Germany,F,UEFA,21,İlkay Gündoğan,MF,1990-10-24,Gelsenkirchen,Germany,No,51.5103,7.0942,26,4,Manchester City,ENG,Q161089
+Germany,Germany,F,UEFA,22,Marc-André ter Stegen,GK,1992-04-30,Mönchengladbach,Germany,No,51.2,6.4333,20,0,Barcelona,ESP,Q160472
+Germany,Germany,F,UEFA,23,Mario Gómez,FW,1985-07-10,Riedlingen,Germany,No,48.1553,9.4728,75,31,VfB Stuttgart,GER,Q45766
+Mexico,Mexico,F,CONCACAF,1,José de Jesús Corona,GK,1981-01-26,Guadalajara,Mexico,No,20.6764,-103.3422,52,0,Cruz Azul,MEX,Q530450
+Mexico,Mexico,F,CONCACAF,2,Hugo Ayala,DF,1987-03-31,Morelia,Mexico,No,19.7028,-101.1922,43,1,Tigres UANL,MEX,Q2348402
+Mexico,Mexico,F,CONCACAF,3,Carlos Salcedo,DF,1993-09-29,Guadalajara,Mexico,No,20.6764,-103.3422,21,0,Eintracht Frankfurt,GER,Q16235799
+Mexico,Mexico,F,CONCACAF,4,Rafael Márquez,DF,1979-02-13,Zamora de Hidalgo,Mexico,No,19.9833,-102.2833,145,18,Atlas,MEX,Q186330
+Mexico,Mexico,F,CONCACAF,5,Érick Gutiérrez,MF,1995-06-15,Los Mochis,Mexico,No,25.7936,-108.9969,9,0,Pachuca,MEX,Q18921825
+Mexico,Mexico,F,CONCACAF,6,Jonathan dos Santos,MF,1990-04-26,Monterrey,Mexico,No,25.6844,-100.3181,32,0,LA Galaxy,USA,Q17492
+Mexico,Mexico,F,CONCACAF,7,Miguel Layún,MF,1988-06-25,Córdoba,Mexico,No,18.8942,-96.9347,64,6,Sevilla,ESP,Q2358664
+Mexico,Mexico,F,CONCACAF,8,Marco Fabián,FW,1989-07-21,Guadalajara,Mexico,No,20.6764,-103.3422,39,9,Eintracht Frankfurt,GER,Q248057
+Mexico,Mexico,F,CONCACAF,9,Raúl Jiménez,FW,1991-05-05,Tepeji del Río de Ocampo Municipality,Mexico,No,19.9053,-99.3417,63,13,Benfica,POR,Q1925465
+Mexico,Mexico,F,CONCACAF,10,Giovani dos Santos,MF,1989-05-11,Mexico City,Mexico,No,19.3538,-99.1359,105,19,LA Galaxy,USA,Q562337
+Mexico,Mexico,F,CONCACAF,11,Carlos Vela,FW,1989-03-01,Cancun,Mexico,No,21.1614,-86.8248,68,18,Los Angeles FC,USA,Q47950
+Mexico,Mexico,F,CONCACAF,12,Alfredo Talavera,GK,1982-09-18,La Barca,Mexico,No,20.2914,-102.5464,27,0,Toluca,MEX,Q2118086
+Mexico,Mexico,F,CONCACAF,13,Guillermo Ochoa,GK,1985-07-13,Poza Rica de Hidalgo,Mexico,No,20.5333,-97.45,94,0,Standard Liège,BEL,Q215522
+Mexico,Mexico,F,CONCACAF,14,Javier Hernández,FW,1988-06-01,Guadalajara,Mexico,No,20.6764,-103.3422,102,49,West Ham United,ENG,Q165125
+Mexico,Mexico,F,CONCACAF,15,Héctor Moreno,DF,1988-01-17,Culiacán,Mexico,No,24.7903,-107.3878,92,3,Real Sociedad,ESP,Q313158
+Mexico,Mexico,F,CONCACAF,16,Héctor Herrera,DF,1990-04-19,Tijuana,Mexico,No,32.5364,-117.0372,66,5,Porto,POR,Q2297174
+Mexico,Mexico,F,CONCACAF,17,Jesús Manuel Corona,MF,1993-01-06,Hermosillo,Mexico,No,29.075,-110.9583,36,7,Porto,POR,Q607790
+Mexico,Mexico,F,CONCACAF,18,Andrés Guardado,MF,1986-09-28,Guadalajara,Mexico,No,20.6764,-103.3422,145,25,Real Betis,ESP,Q19364
+Mexico,Mexico,F,CONCACAF,19,Oribe Peralta,FW,1984-01-12,Torreón,Mexico,No,25.5439,-103.419,67,26,América,MEX,Q456834
+Mexico,Mexico,F,CONCACAF,20,Javier Aquino,MF,1990-02-11,Oaxaca City,Mexico,No,17.0606,-96.7253,53,0,Tigres UANL,MEX,Q2408770
+Mexico,Mexico,F,CONCACAF,21,Edson Álvarez,DF,1997-10-24,Tlalnepantla,Mexico,No,19.5367,-99.1947,13,1,América,MEX,Q27859514
+Mexico,Mexico,F,CONCACAF,22,Hirving Lozano,FW,1995-07-30,Mexico City,Mexico,No,19.3538,-99.1359,28,7,PSV Eindhoven,NED,Q17633812
+Mexico,Mexico,F,CONCACAF,23,Jesús Gallardo,MF,1994-08-15,Heroica Cárdenas,Mexico,No,17.9894,-93.3769,23,0,Pumas UNAM,MEX,Q22092356
+South Korea,South Korea,F,AFC,1,Kim Seung-gyu,GK,1990-09-30,Ulsan,South Korea,No,35.55,129.3167,33,0,Vissel Kobe,JPN,Q6409355
+South Korea,South Korea,F,AFC,2,Lee Yong,DF,1986-12-24,Hanam,South Korea,No,37.5392,127.2147,28,0,Jeonbuk Hyundai Motors,KOR,Q6515614
+South Korea,South Korea,F,AFC,3,Jung Seung-hyun,DF,1994-04-03,Incheon,South Korea,No,37.4639,126.6486,6,0,Sagan Tosu,JPN,Q20444686
+South Korea,South Korea,F,AFC,4,Oh Ban-suk,DF,1988-05-20,Gwacheon,South Korea,No,37.4289,126.9892,2,0,Jeju United,KOR,Q7080413
+South Korea,South Korea,F,AFC,5,Yun Young-sun,DF,1988-10-04,Seoul,South Korea,No,37.56,126.99,6,0,Seongnam FC,KOR,Q8061211
+South Korea,South Korea,F,AFC,6,Park Joo-ho,DF,1987-01-16,Seoul,South Korea,No,37.56,126.99,36,0,Ulsan Hyundai,KOR,Q211698
+South Korea,South Korea,F,AFC,7,Son Heung-min,FW,1992-07-08,Chuncheon,South Korea,No,37.8747,127.7342,67,21,Tottenham Hotspur,ENG,Q439722
+South Korea,South Korea,F,AFC,8,Ju Se-jong,MF,1990-10-30,Anyang,People's Republic of China,Yes,36.0956,114.3461,11,1,Asan Mugunghwa,KOR,Q17403359
+South Korea,South Korea,F,AFC,9,Kim Shin-wook,FW,1988-04-14,Gwacheon,South Korea,No,37.4289,126.9892,50,10,Jeonbuk Hyundai Motors,KOR,Q488717
+South Korea,South Korea,F,AFC,10,Lee Seung-woo,MF,1998-01-06,Suwon,South Korea,No,37.2858,127.01,4,0,Hellas Verona,ITA,Q16182353
+South Korea,South Korea,F,AFC,11,Hwang Hee-chan,FW,1996-01-26,Chuncheon,South Korea,No,37.8747,127.7342,14,2,Red Bull Salzburg,AUT,Q18551518
+South Korea,South Korea,F,AFC,12,Kim Min-woo,DF,1990-02-25,Jinju,South Korea,No,35.1928,128.0847,20,1,Sangju Sangmu,KOR,Q498660
+South Korea,South Korea,F,AFC,13,Koo Ja-cheol,MF,1989-02-27,Chungju,South Korea,No,37.0178,127.8772,68,19,FC Augsburg,GER,Q348543
+South Korea,South Korea,F,AFC,14,Hong Chul,DF,1990-09-17,Hwaseong,South Korea,No,37.2,126.7667,14,0,Sangju Sangmu,KOR,Q497837
+South Korea,South Korea,F,AFC,15,Jung Woo-young,MF,1989-12-14,Ulsan,South Korea,No,35.55,129.3167,30,1,Vissel Kobe,JPN,Q180941
+South Korea,South Korea,F,AFC,16,Ki Sung-yueng,MF,1989-01-24,Gwangju,South Korea,No,35.1667,126.9167,102,10,Swansea City,WAL,Q313083
+South Korea,South Korea,F,AFC,17,Lee Jae-sung,MF,1992-08-10,Ulsan,South Korea,No,35.55,129.3167,35,6,Jeonbuk Hyundai Motors,KOR,Q16234741
+South Korea,South Korea,F,AFC,18,Moon Seon-min,MF,1992-06-09,Seoul,South Korea,No,37.56,126.99,3,1,Incheon United,KOR,Q16235005
+South Korea,South Korea,F,AFC,19,Kim Young-gwon,DF,1990-02-27,Jeonju,South Korea,No,35.8239,127.1475,53,2,Guangzhou Evergrande,CHN,Q168530
+South Korea,South Korea,F,AFC,20,Jang Hyun-soo,DF,1991-09-28,Seoul,South Korea,No,37.56,126.99,51,3,FC Tokyo,JPN,Q168448
+South Korea,South Korea,F,AFC,21,Kim Jin-hyeon,GK,1987-07-06,Suwon,South Korea,No,37.2858,127.01,15,0,Cerezo Osaka,JPN,Q168480
+South Korea,South Korea,F,AFC,22,Go Yo-han,DF,1988-03-10,Masan,South Korea,No,35.1833,128.55,20,0,FC Seoul,KOR,Q6424182
+South Korea,South Korea,F,AFC,23,Jo Hyeon-woo,GK,1991-09-25,Seoul,South Korea,No,37.56,126.99,6,0,Daegu FC,KOR,Q15622446
+Sweden,Sweden,F,UEFA,1,Robin Olsen,GK,1990-01-08,Malmö,Sweden,No,55.5833,13.0,18,0,Copenhagen,DEN,Q6799321
+Sweden,Sweden,F,UEFA,2,Mikael Lustig,DF,1986-12-13,Umeå,Sweden,No,63.8285,20.2706,66,6,Celtic,SCO,Q316932
+Sweden,Sweden,F,UEFA,3,Victor Lindelöf,DF,1994-07-17,Västerås,Sweden,No,59.6173,16.5422,21,1,Manchester United,ENG,Q4125587
+Sweden,Sweden,F,UEFA,4,Andreas Granqvist,DF,1985-04-16,Påarp,Sweden,No,56.0338,12.8209,72,6,Krasnodar,RUS,Q178270
+Sweden,Sweden,F,UEFA,5,Martin Olsson,DF,1988-05-17,Gävle,Sweden,No,60.6748,17.1444,43,5,Swansea City,WAL,Q312935
+Sweden,Sweden,F,UEFA,6,Ludwig Augustinsson,DF,1994-04-21,Stockholm,Sweden,No,59.3294,18.0686,15,0,Werder Bremen,GER,Q4806248
+Sweden,Sweden,F,UEFA,7,Sebastian Larsson,MF,1985-06-06,Eskilstuna,Sweden,No,59.3773,16.5127,100,6,Hull City,ENG,Q83638
+Sweden,Sweden,F,UEFA,8,Albin Ekdal,MF,1989-07-28,Stockholm,Sweden,No,59.3294,18.0686,34,0,Hamburger SV,GER,Q371652
+Sweden,Sweden,F,UEFA,9,Marcus Berg,FW,1986-08-17,Torsby,Sweden,No,60.1368,13.0072,57,18,Al Ain,UAE,Q311910
+Sweden,Sweden,F,UEFA,10,Emil Forsberg,MF,1991-10-23,Sundsvall,Sweden,No,62.3955,17.286,36,6,RB Leipzig,GER,Q5371234
+Sweden,Sweden,F,UEFA,11,John Guidetti,FW,1992-04-15,Västerled,Sweden,No,59.3278,17.9673,20,1,Alavés,ESP,Q372276
+Sweden,Sweden,F,UEFA,12,Karl-Johan Johnsson,GK,1990-01-28,Ränneslöv,Sweden,No,56.4523,13.0734,5,0,Guingamp,FRA,Q1334998
+Sweden,Sweden,F,UEFA,13,Gustav Svensson,MF,1987-02-07,Gothenburg,Sweden,No,57.7075,11.9675,13,0,Seattle Sounders FC,USA,Q936854
+Sweden,Sweden,F,UEFA,14,Filip Helander,DF,1993-04-22,Malmö,Sweden,No,55.5833,13.0,4,0,Bologna,ITA,Q2946166
+Sweden,Sweden,F,UEFA,15,Oscar Hiljemark,MF,1992-06-28,Gislaved,Sweden,No,57.2996,13.5636,22,2,Genoa,ITA,Q152067
+Sweden,Sweden,F,UEFA,16,Emil Krafth,DF,1994-08-02,Ljungby,Sweden,No,56.8354,13.941,13,0,Bologna,ITA,Q5371332
+Sweden,Sweden,F,UEFA,17,Viktor Claesson,MF,1992-01-02,Värnamo,Sweden,No,57.1818,14.0585,22,3,Krasnodar,RUS,Q973265
+Sweden,Sweden,F,UEFA,18,Pontus Jansson,DF,1991-02-13,Arlöv,Sweden,No,55.6333,13.0333,15,0,Leeds United,ENG,Q1355390
+Sweden,Sweden,F,UEFA,19,Marcus Rohdén,MF,1991-05-11,Värnamo,Sweden,No,57.1818,14.0585,12,1,Crotone,ITA,Q6076905
+Sweden,Sweden,F,UEFA,20,Ola Toivonen,FW,1986-07-03,Degerfors,Sweden,No,59.2407,14.4302,59,13,Toulouse,FRA,Q11956
+Sweden,Sweden,F,UEFA,21,Jimmy Durmaz,MF,1989-03-22,Örebro,Sweden,No,59.2669,15.1965,45,3,Toulouse,FRA,Q1365667
+Sweden,Sweden,F,UEFA,22,Isaac Kiese Thelin,FW,1992-06-24,Örebro,Sweden,No,59.2669,15.1965,20,2,Waasland-Beveren,BEL,Q6077213
+Sweden,Sweden,F,UEFA,23,Kristoffer Nordfeldt,GK,1989-06-23,Stockholm,Sweden,No,59.3294,18.0686,8,0,Swansea City,WAL,Q1398221
+Belgium,Belgium,G,UEFA,1,Thibaut Courtois,GK,1992-05-11,Bree,Belgium,No,51.1333,5.5833,58,0,Chelsea,ENG,Q73360
+Belgium,Belgium,G,UEFA,2,Toby Alderweireld,DF,1989-03-02,Wilrijk,Belgium,No,51.1667,4.3833,77,3,Tottenham Hotspur,ENG,Q128840
+Belgium,Belgium,G,UEFA,3,Thomas Vermaelen,DF,1985-11-14,Antwerp,Belgium,No,51.2211,4.3997,66,1,Barcelona,ESP,Q184177
+Belgium,Belgium,G,UEFA,4,Vincent Kompany,DF,1986-04-10,Uccle,Belgium,No,50.8036,4.3339,77,4,Manchester City,ENG,Q201381
+Belgium,Belgium,G,UEFA,5,Jan Vertonghen,DF,1987-04-24,Sint-Niklaas,Belgium,No,51.1644,4.1392,102,8,Tottenham Hotspur,ENG,Q313170
+Belgium,Belgium,G,UEFA,6,Axel Witsel,MF,1989-01-12,Liège,Belgium,No,50.6397,5.5706,90,9,Tianjin Quanjian,CHN,Q151838
+Belgium,Belgium,G,UEFA,7,Kevin De Bruyne,MF,1991-06-28,Drongen,Belgium,No,51.0528,3.6617,62,14,Manchester City,ENG,Q357984
+Belgium,Belgium,G,UEFA,8,Marouane Fellaini,MF,1987-11-22,Etterbeek,Belgium,No,50.8361,4.3861,82,17,Manchester United,ENG,Q275169
+Belgium,Belgium,G,UEFA,9,Romelu Lukaku,FW,1993-05-13,Antwerp,Belgium,No,51.2211,4.3997,69,36,Manchester United,ENG,Q313316
+Belgium,Belgium,G,UEFA,10,Eden Hazard,FW,1991-01-07,La Louvière,Belgium,No,50.4778,4.1881,86,22,Chelsea,ENG,Q214204
+Belgium,Belgium,G,UEFA,11,Yannick Carrasco,MF,1993-09-04,Elsene/Ixelles,Belgium,No,50.8331,4.3669,26,5,Dalian Yifang,CHN,Q4284482
+Belgium,Belgium,G,UEFA,12,Simon Mignolet,GK,1988-03-06,Sint-Truiden,Belgium,No,50.8167,5.1833,21,0,Liverpool,ENG,Q125460
+Belgium,Belgium,G,UEFA,13,Koen Casteels,GK,1992-06-25,Bonheiden,Belgium,No,51.0253,4.5483,0,0,VfL Wolfsburg,GER,Q1756556
+Belgium,Belgium,G,UEFA,14,Dries Mertens,FW,1987-05-06,Leuven,Belgium,No,50.8775,4.7044,69,14,Napoli,ITA,Q11954
+Belgium,Belgium,G,UEFA,15,Thomas Meunier,DF,1991-09-12,Sainte-Ode,Belgium,No,50.027,5.5239,25,5,Paris Saint-Germain,FRA,Q2036160
+Belgium,Belgium,G,UEFA,16,Thorgan Hazard,MF,1993-03-29,La Louvière,Belgium,No,50.4778,4.1881,11,1,Borussia Mönchengladbach,GER,Q714116
+Belgium,Belgium,G,UEFA,17,Youri Tielemans,MF,1997-05-07,Sint-Pieters-Leeuw,Belgium,No,50.7833,4.25,9,0,Monaco,FRA,Q14327453
+Belgium,Belgium,G,UEFA,18,Adnan Januzaj,FW,1995-02-05,Brussels,Belgium,No,50.8467,4.3517,8,0,Real Sociedad,ESP,Q14558450
+Belgium,Belgium,G,UEFA,19,Mousa Dembélé,MF,1987-07-16,Wilrijk,Belgium,No,51.1667,4.3833,76,5,Tottenham Hotspur,ENG,Q59194
+Belgium,Belgium,G,UEFA,20,Dedryck Boyata,DF,1990-11-28,Uccle,Belgium,No,50.8036,4.3339,7,0,Celtic,SCO,Q328911
+Belgium,Belgium,G,UEFA,21,Michy Batshuayi,FW,1993-10-02,Brussels,Belgium,No,50.8467,4.3517,16,7,Borussia Dortmund,GER,Q2301910
+Belgium,Belgium,G,UEFA,22,Nacer Chadli,MF,1989-08-02,Liège,Belgium,No,50.6397,5.5706,45,5,West Bromwich Albion,ENG,Q795451
+Belgium,Belgium,G,UEFA,23,Leander Dendoncker,DF,1995-04-15,Passendale,Belgium,No,50.9003,3.0206,5,0,Anderlecht,BEL,Q14852383
+England,England,G,UEFA,1,Jordan Pickford,GK,1994-03-07,Washington,England,No,54.9,-1.52,3,0,Everton,ENG,Q13014035
+England,England,G,UEFA,2,Kyle Walker,DF,1990-05-28,Sheffield,England,No,53.3808,-1.4703,35,0,Manchester City,ENG,Q59108
+England,England,G,UEFA,3,Danny Rose,DF,1990-07-02,Doncaster,England,No,53.5228,-1.1325,18,0,Tottenham Hotspur,ENG,Q83498
+England,England,G,UEFA,4,Eric Dier,MF,1994-01-15,Cheltenham,England,No,51.8965,-2.0784,26,3,Tottenham Hotspur,ENG,Q1439915
+England,England,G,UEFA,5,John Stones,DF,1994-05-28,Barnsley,England,No,53.5536,-1.4789,26,0,Manchester City,ENG,Q2025900
+England,England,G,UEFA,6,Harry Maguire,DF,1993-03-05,Sheffield,England,No,53.3808,-1.4703,5,0,Leicester City,ENG,Q165772
+England,England,G,UEFA,7,Jesse Lingard,MF,1992-12-15,Warrington,England,No,53.3873,-2.6029,12,1,Manchester United,ENG,Q6186603
+England,England,G,UEFA,8,Jordan Henderson,MF,1990-06-17,Sunderland,England,No,54.9044,-1.3811,39,0,Liverpool,ENG,Q273715
+England,England,G,UEFA,9,Harry Kane,FW,1993-07-28,Walthamstow,England,No,51.584,-0.0211,24,13,Tottenham Hotspur,ENG,Q969725
+England,England,G,UEFA,10,Raheem Sterling,FW,1994-12-08,Kingston,Jamaica,Yes,17.9714,-76.7931,38,2,Manchester City,ENG,Q312157
+England,England,G,UEFA,11,Jamie Vardy,FW,1987-01-11,Sheffield,England,No,53.3808,-1.4703,22,7,Leicester City,ENG,Q6147586
+England,England,G,UEFA,12,Kieran Trippier,DF,1990-09-19,Bury,England,No,53.5932,-2.2986,7,0,Tottenham Hotspur,ENG,Q1083432
+England,England,G,UEFA,13,Jack Butland,GK,1993-03-10,Bristol,England,No,51.4536,-2.5975,8,0,Stoke City,ENG,Q313089
+England,England,G,UEFA,14,Danny Welbeck,FW,1990-11-26,Manchester,England,No,53.4794,-2.2453,39,16,Arsenal,ENG,Q188457
+England,England,G,UEFA,15,Gary Cahill,DF,1985-12-19,Dronfield,England,No,53.3024,-1.4664,60,5,Chelsea,ENG,Q223827
+England,England,G,UEFA,16,Phil Jones,DF,1992-02-21,Preston,England,No,53.7594,-2.6981,25,0,Manchester United,ENG,Q206641
+England,England,G,UEFA,17,Fabian Delph,DF,1989-11-21,Bradford,England,No,53.7944,-1.7519,11,0,Manchester City,ENG,Q166285
+England,England,G,UEFA,18,Ashley Young,DF,1985-07-09,Stevenage,England,No,51.9017,-0.2019,34,7,Manchester United,ENG,Q10602
+England,England,G,UEFA,19,Marcus Rashford,FW,1997-10-31,Manchester,England,No,53.4794,-2.2453,19,3,Manchester United,ENG,Q22951255
+England,England,G,UEFA,20,Dele Alli,MF,1996-04-11,Milton Keynes,England,No,52.0333,-0.7667,25,2,Tottenham Hotspur,ENG,Q10553748
+England,England,G,UEFA,21,Ruben Loftus-Cheek,MF,1996-01-23,Lewisham,England,No,51.4615,-0.0054,4,0,Crystal Palace,ENG,Q18616995
+England,England,G,UEFA,22,Trent Alexander-Arnold,DF,1998-10-07,Liverpool,England,No,53.4072,-2.9917,1,0,Liverpool,ENG,Q27569376
+England,England,G,UEFA,23,Nick Pope,GK,1992-04-19,Soham,England,No,52.3338,0.3361,1,0,Burnley,ENG,Q15999945
+Panama,Panama,G,CONCACAF,1,Jaime Penedo,GK,1981-09-26,Panama City,Panama,No,8.9711,-79.5347,131,0,Dinamo București,ROU,Q2714776
+Panama,Panama,G,CONCACAF,2,Michael Amir Murillo,DF,1996-02-11,Panama City,Panama,No,8.9711,-79.5347,22,2,New York Red Bulls,USA,Q27805413
+Panama,Panama,G,CONCACAF,3,Harold Cummings,DF,1992-03-01,Panama City,Panama,No,8.9711,-79.5347,52,0,San Jose Earthquakes,USA,Q5660408
+Panama,Panama,G,CONCACAF,4,Fidel Escobar,DF,1995-01-09,Panama City,Panama,No,8.9711,-79.5347,23,1,New York Red Bulls,USA,Q20090660
+Panama,Panama,G,CONCACAF,5,Román Torres,DF,1986-03-20,Panama City,Panama,No,8.9711,-79.5347,111,10,Seattle Sounders FC,USA,Q2565181
+Panama,Panama,G,CONCACAF,6,Gabriel Gómez,MF,1984-05-29,Panama City,Panama,No,8.9711,-79.5347,144,12,Atlético Bucaramanga,COL,Q981799
+Panama,Panama,G,CONCACAF,7,Blas Pérez,FW,1981-03-13,Panama City,Panama,No,8.9711,-79.5347,118,43,Municipal,GUA,Q2528573
+Panama,Panama,G,CONCACAF,8,Yoel Bárcenas,MF,1993-10-23,Colón City,Panama,No,9.3598,-79.9004,29,0,Tapachula,MEX,Q21072120
+Panama,Panama,G,CONCACAF,9,Gabriel Torres,FW,1988-10-31,Panama City,Panama,No,8.9711,-79.5347,72,14,Huachipato,CHI,Q5515888
+Panama,Panama,G,CONCACAF,10,Ismael Díaz,FW,1997-05-12,Panama City,Panama,No,8.9711,-79.5347,11,2,Deportivo Fabril,ESP,Q18921648
+Panama,Panama,G,CONCACAF,11,Armando Cooper,MF,1987-11-26,Colón City,Panama,No,9.3598,-79.9004,98,7,Universidad de Chile,CHI,Q2053749
+Panama,Panama,G,CONCACAF,12,José Calderón,GK,1985-08-14,Panama City,Panama,No,8.9711,-79.5347,31,0,Chorrillo,PAN,Q570645
+Panama,Panama,G,CONCACAF,13,Adolfo Machado,DF,1985-02-14,Panama City,Panama,No,8.9711,-79.5347,76,1,Houston Dynamo,USA,Q3605454
+Panama,Panama,G,CONCACAF,14,Valentín Pimentel,MF,1991-05-30,Panama City,Panama,No,8.9711,-79.5347,23,1,Plaza Amador,PAN,Q20826255
+Panama,Panama,G,CONCACAF,15,Eric Davis,DF,1991-03-31,Colón City,Panama,No,9.3598,-79.9004,38,0,Dunajská Streda,SVK,Q3731469
+Panama,Panama,G,CONCACAF,16,Abdiel Arroyo,FW,1993-12-13,Colón City,Panama,No,9.3598,-79.9004,33,5,Alajuelense,CRC,Q20675902
+Panama,Panama,G,CONCACAF,17,Luis Ovalle,DF,1988-09-07,Panama City,Panama,No,8.9711,-79.5347,25,0,CD Olimpia,HON,Q3840399
+Panama,Panama,G,CONCACAF,18,Luis Tejada,FW,1982-03-28,Panama City,Panama,No,8.9711,-79.5347,105,43,Sport Boys,PER,Q1457192
+Panama,Panama,G,CONCACAF,19,Ricardo Ávila,MF,1997-02-04,Panama City,Panama,No,8.9711,-79.5347,5,0,Gent,BEL,Q28935645
+Panama,Panama,G,CONCACAF,20,Aníbal Godoy,MF,1990-02-10,Panama City,Panama,No,8.9711,-79.5347,88,1,San Jose Earthquakes,USA,Q2759958
+Panama,Panama,G,CONCACAF,21,José Luis Rodríguez,MF,1998-06-19,Panama City,Panama,No,8.9711,-79.5347,2,0,Gent,BEL,Q54512527
+Panama,Panama,G,CONCACAF,22,Álex Rodríguez,GK,1990-08-05,Panama City,Panama,No,8.9711,-79.5347,6,0,San Francisco,PAN,Q13615295
+Panama,Panama,G,CONCACAF,23,Felipe Baloy,DF,1981-02-24,Panama City,Panama,No,8.9711,-79.5347,102,3,Municipal,GUA,Q2499879
+Tunisia,Tunisia,G,CAF,1,Farouk Ben Mustapha,GK,1989-07-01,Bizerte,Tunisia,No,37.2744,9.8739,15,0,Al Shabab,KSA,Q2759083
+Tunisia,Tunisia,G,CAF,2,Syam Ben Youssef,DF,1989-03-31,Marseille,France,Yes,43.2967,5.3764,42,1,Kasımpaşa,TUR,Q3506741
+Tunisia,Tunisia,G,CAF,3,Yohan Benalouane,DF,1987-03-28,Bagnols-sur-Cèze,France,Yes,44.1625,4.62,4,0,Leicester City,ENG,Q2517101
+Tunisia,Tunisia,G,CAF,4,Yassine Meriah,DF,1993-07-02,Tunis,Tunisia,No,36.8008,10.18,16,1,CS Sfaxien,TUN,Q19956607
+Tunisia,Tunisia,G,CAF,5,Oussama Haddadi,DF,1992-01-28,Tunis,Tunisia,No,36.8008,10.18,9,0,Dijon,FRA,Q3358527
+Tunisia,Tunisia,G,CAF,6,Rami Bedoui,DF,1990-01-19,Sousse,Tunisia,No,35.8333,10.6333,8,0,Étoile du Sahel,TUN,Q3418475
+Tunisia,Tunisia,G,CAF,7,Saîf-Eddine Khaoui,FW,1995-04-27,13th arrondissement of Paris,France,Yes,48.8322,2.3556,5,0,Troyes,FRA,Q17580135
+Tunisia,Tunisia,G,CAF,8,Fakhreddine Ben Youssef,FW,1991-06-23,Tunis,Tunisia,No,36.8008,10.18,39,5,Al-Ettifaq,KSA,Q3064692
+Tunisia,Tunisia,G,CAF,9,Anice Badri,MF,1990-09-18,Lyon,France,Yes,45.7675,4.835,7,2,Espérance de Tunis,TUN,Q17442694
+Tunisia,Tunisia,G,CAF,10,Wahbi Khazri,FW,1991-02-08,Ajaccio,France,Yes,41.9256,8.7364,35,12,Rennes,FRA,Q27794
+Tunisia,Tunisia,G,CAF,11,Dylan Bronn,DF,1995-06-19,Cannes,France,Yes,43.5525,7.0214,5,0,Gent,BEL,Q26405549
+Tunisia,Tunisia,G,CAF,12,Ali Maâloul,DF,1990-01-01,Sfax,Tunisia,No,34.74,10.76,46,0,Al Ahly,EGY,Q2836275
+Tunisia,Tunisia,G,CAF,13,Ferjani Sassi,MF,1992-03-18,Aryanah,Tunisia,No,36.8625,10.1956,39,3,Al Nassr,KSA,Q16636036
+Tunisia,Tunisia,G,CAF,14,Mohamed Amine Ben Amor,MF,1992-05-03,Sousse,Tunisia,No,35.8333,10.6333,26,1,Al Ahli,KSA,Q22948792
+Tunisia,Tunisia,G,CAF,15,Ahmed Khalil,FW,1994-12-21,Kairouan,Tunisia,No,35.6833,10.1,3,0,Club Africain,TUN,Q22928576
+Tunisia,Tunisia,G,CAF,16,Aymen Mathlouthi,GK,1984-09-14,Tunis,Tunisia,No,36.8008,10.18,70,0,Al Batin,KSA,Q793138
+Tunisia,Tunisia,G,CAF,17,Ellyes Skhiri,MF,1995-05-10,Lunel,France,Yes,43.6769,4.1353,5,0,Montpellier,FRA,Q20641500
+Tunisia,Tunisia,G,CAF,18,Bassem Srarfi,FW,1997-06-25,Tunis,Tunisia,No,36.8008,10.18,5,0,Nice,FRA,Q28655133
+Tunisia,Tunisia,G,CAF,19,Saber Khalifa,FW,1986-10-14,Gabès,Tunisia,No,33.8814,10.0983,44,7,Club Africain,TUN,Q44689
+Tunisia,Tunisia,G,CAF,20,Ghailene Chaalali,FW,1994-02-28,Manouba,Tunisia,No,36.8,10.1,6,1,Espérance de Tunis,TUN,Q21528688
+Tunisia,Tunisia,G,CAF,21,Hamdi Nagguez,DF,1992-10-28,Menzel Kamel,Tunisia,No,35.6333,10.6667,15,0,Zamalek,EGY,Q20666647
+Tunisia,Tunisia,G,CAF,22,Mouez Hassen,GK,1995-03-05,Fréjus,France,Yes,43.4331,6.7356,3,0,Châteauroux,FRA,Q15087461
+Tunisia,Tunisia,G,CAF,23,Naïm Sliti,FW,1992-07-27,Marseille,France,Yes,43.2967,5.3764,17,3,Dijon,FRA,Q20641502
+Colombia,Colombia,H,CONMEBOL,1,David Ospina,GK,1988-08-31,Itagüí,Colombia,No,6.1726,-75.6096,86,0,Arsenal,ENG,Q436987
+Colombia,Colombia,H,CONMEBOL,2,Cristián Zapata,DF,1986-09-30,Padilla,Colombia,No,3.2219,-76.3131,55,2,Milan,ITA,Q316762
+Colombia,Colombia,H,CONMEBOL,3,Óscar Murillo,DF,1988-04-18,Armenia,Colombia,No,4.5389,-75.6725,13,0,Pachuca,MEX,Q7106150
+Colombia,Colombia,H,CONMEBOL,4,Santiago Arias,DF,1992-01-13,Medellín,Colombia,No,6.2502,-75.5676,41,0,PSV Eindhoven,NED,Q2502118
+Colombia,Colombia,H,CONMEBOL,5,Wilmar Barrios,MF,1993-10-16,Cartagena,Colombia,No,10.4236,-75.5253,10,0,Boca Juniors,ARG,Q19661792
+Colombia,Colombia,H,CONMEBOL,6,Carlos Sánchez,MF,1986-02-06,Quibdó,Colombia,No,5.6923,-76.6582,85,0,Espanyol,ESP,Q116602
+Colombia,Colombia,H,CONMEBOL,7,Carlos Bacca,FW,1986-09-08,Barranquilla,Colombia,No,10.9833,-74.8019,45,14,Villarreal,ESP,Q74681
+Colombia,Colombia,H,CONMEBOL,8,Abel Aguilar,MF,1985-01-06,Bogotá,Colombia,No,4.6097,-74.0817,70,7,Deportivo Cali,COL,Q318416
+Colombia,Colombia,H,CONMEBOL,9,Radamel Falcao,FW,1986-02-10,Santa Marta,Colombia,No,11.2361,-74.2017,73,29,Monaco,FRA,Q138172
+Colombia,Colombia,H,CONMEBOL,10,James Rodríguez,MF,1991-07-12,Cúcuta,Colombia,No,7.9075,-72.5047,63,21,Bayern Munich,GER,Q368441
+Colombia,Colombia,H,CONMEBOL,11,Juan Cuadrado,MF,1988-05-26,Necoclí,Colombia,No,8.4258,-76.7839,70,7,Juventus,ITA,Q509374
+Colombia,Colombia,H,CONMEBOL,12,Camilo Vargas,GK,1989-03-09,Bogotá,Colombia,No,4.6097,-74.0817,5,0,Deportivo Cali,COL,Q5026758
+Colombia,Colombia,H,CONMEBOL,13,Yerry Mina,DF,1994-09-23,Guachené,Colombia,No,3.1336,-76.3925,12,3,Barcelona,ESP,Q16648816
+Colombia,Colombia,H,CONMEBOL,14,Luis Muriel,FW,1991-04-16,Santo Tomás,Colombia,No,10.7575,-74.7558,18,2,Sevilla,ESP,Q1032597
+Colombia,Colombia,H,CONMEBOL,15,Mateus Uribe,MF,1991-03-21,Medellín,Colombia,No,6.2502,-75.5676,8,0,América,MEX,Q20017202
+Colombia,Colombia,H,CONMEBOL,16,Jefferson Lerma,MF,1994-10-25,El Cerrito,Colombia,No,3.6839,-76.3111,5,0,Levante,ESP,Q16300824
+Colombia,Colombia,H,CONMEBOL,17,Johan Mojica,DF,1992-08-21,Cali,Colombia,No,3.44,-76.5197,4,1,Girona,ESP,Q5932872
+Colombia,Colombia,H,CONMEBOL,18,Farid Díaz,DF,1983-07-20,Valledupar,Colombia,No,10.4603,-73.2597,13,0,Olimpia,PAR,Q5435246
+Colombia,Colombia,H,CONMEBOL,19,Miguel Borja,FW,1993-01-26,La Paz,Bolivia,Yes,-16.4958,-68.1333,7,2,Palmeiras,BRA,Q4094820
+Colombia,Colombia,H,CONMEBOL,20,Juan Fernando Quintero,MF,1993-01-18,Medellín,Colombia,No,6.2502,-75.5676,15,2,River Plate,ARG,Q2092409
+Colombia,Colombia,H,CONMEBOL,21,José Izquierdo,FW,1992-07-07,Pereira,Colombia,No,4.8144,-75.6947,5,1,Brighton & Hove Albion,ENG,Q5940681
+Colombia,Colombia,H,CONMEBOL,22,José Fernando Cuadrado,GK,1985-06-01,Valledupar,Colombia,No,10.4603,-73.2597,1,0,Once Caldas,COL,Q6279371
+Colombia,Colombia,H,CONMEBOL,23,Davinson Sánchez,DF,1996-06-12,Caloto,Colombia,No,3.0356,-76.4078,9,0,Tottenham Hotspur,ENG,Q20737387
+Japan,Japan,H,AFC,1,Eiji Kawashima,GK,1983-03-20,Saitama,Japan,No,35.8614,139.6456,84,0,Metz,FRA,Q310610
+Japan,Japan,H,AFC,2,Naomichi Ueda,DF,1994-10-24,Uki,Japan,No,32.6478,130.6843,4,0,Kashima Antlers,JPN,Q10860995
+Japan,Japan,H,AFC,3,Gen Shoji,DF,1992-12-11,Kobe,Japan,No,34.6902,135.1954,11,1,Kashima Antlers,JPN,Q5530861
+Japan,Japan,H,AFC,4,Keisuke Honda,MF,1986-06-13,Settsu,Japan,No,34.7773,135.5618,95,36,Pachuca,MEX,Q202054
+Japan,Japan,H,AFC,5,Yūto Nagatomo,DF,1986-09-12,Saijo,Japan,No,33.9196,133.1812,105,3,Galatasaray,TUR,Q281734
+Japan,Japan,H,AFC,6,Wataru Endo,DF,1993-02-09,Totsuka-ku,Japan,No,35.3964,139.5325,12,0,Urawa Red Diamonds,JPN,Q10526787
+Japan,Japan,H,AFC,7,Gaku Shibasaki,MF,1992-05-28,Noheji,Japan,No,40.8644,141.1287,18,3,Getafe,ESP,Q2011456
+Japan,Japan,H,AFC,8,Genki Haraguchi,MF,1991-05-09,Kumagaya,Japan,No,36.1474,139.3886,33,6,Fortuna Düsseldorf,GER,Q982163
+Japan,Japan,H,AFC,9,Shinji Okazaki,FW,1986-04-16,Takarazuka,Japan,No,34.8,135.3603,113,50,Leicester City,ENG,Q310612
+Japan,Japan,H,AFC,10,Shinji Kagawa,MF,1989-03-17,Tarumi-ku,Japan,No,34.6305,135.0567,92,30,Borussia Dortmund,GER,Q154708
+Japan,Japan,H,AFC,11,Takashi Usami,MF,1992-05-06,Nagaokakyō-shi,Japan,No,34.9268,135.6958,24,3,Fortuna Düsseldorf,GER,Q367474
+Japan,Japan,H,AFC,12,Masaaki Higashiguchi,GK,1986-05-12,Takatsuki,Japan,No,34.846,135.6173,5,0,Gamba Osaka,JPN,Q210054
+Japan,Japan,H,AFC,13,Yoshinori Muto,FW,1992-07-15,Setagaya,Japan,No,35.6466,139.6532,24,2,Mainz 05,GER,Q15401668
+Japan,Japan,H,AFC,14,Takashi Inui,MF,1988-06-02,Ōmihachiman-shi,Japan,No,35.1283,136.0981,27,4,Eibar,ESP,Q61886
+Japan,Japan,H,AFC,15,Yuya Osako,FW,1990-05-18,Kaseda,Japan,No,31.4166,130.3235,29,7,1. FC Köln,GER,Q195620
+Japan,Japan,H,AFC,16,Hotaru Yamaguchi,MF,1990-10-06,Nabari,Japan,No,34.6276,136.1084,42,2,Cerezo Osaka,JPN,Q1091933
+Japan,Japan,H,AFC,17,Makoto Hasebe,MF,1984-01-18,Fujieda,Japan,No,34.8674,138.2577,110,2,Eintracht Frankfurt,GER,Q164676
+Japan,Japan,H,AFC,18,Ryota Oshima,MF,1993-01-23,Shimizu-ku,Japan,No,35.0158,138.4897,5,0,Kawasaki Frontale,JPN,Q3943155
+Japan,Japan,H,AFC,19,Hiroki Sakai,DF,1990-04-12,Kashiwa,Japan,No,35.8676,139.9758,43,0,Marseille,FRA,Q558887
+Japan,Japan,H,AFC,20,Tomoaki Makino,DF,1987-05-11,Nishi-ku,Japan,No,34.3939,132.4344,32,4,Urawa Red Diamonds,JPN,Q558869
+Japan,Japan,H,AFC,21,Gōtoku Sakai,DF,1991-03-14,New York City,United States,Yes,40.7128,-74.0061,41,0,Hamburger SV,GER,Q558820
+Japan,Japan,H,AFC,22,Maya Yoshida,DF,1988-08-24,Nagasaki,Japan,No,32.7495,129.8796,82,10,Southampton,ENG,Q248141
+Japan,Japan,H,AFC,23,Kosuke Nakamura,GK,1995-02-27,Kita,Japan,No,35.7528,139.7336,4,0,Kashiwa Reysol,JPN,Q11365943
+Poland,Poland,H,UEFA,1,Wojciech Szczęsny,GK,1990-04-18,Warsaw,Poland,No,52.23,21.0111,35,0,Juventus,ITA,Q188997
+Poland,Poland,H,UEFA,2,Michał Pazdan,DF,1987-09-21,Kraków,Poland,No,50.0614,19.9372,33,0,Legia Warsaw,POL,Q718231
+Poland,Poland,H,UEFA,3,Artur Jędrzejczyk,DF,1987-11-04,Dębica,Poland,No,50.0517,21.4117,36,3,Legia Warsaw,POL,Q2011808
+Poland,Poland,H,UEFA,4,Thiago Cionek,DF,1986-04-21,Curitiba,Brazil,Yes,-25.4297,-49.2719,19,0,SPAL,ITA,Q1493831
+Poland,Poland,H,UEFA,5,Jan Bednarek,DF,1996-04-12,Słupca,Poland,No,52.3,17.8667,3,0,Southampton,ENG,Q16212492
+Poland,Poland,H,UEFA,6,Jacek Góralski,MF,1992-09-21,Bydgoszcz,Poland,No,53.1167,18.0,5,0,Ludogorets Razgrad,BUL,Q22916491
+Poland,Poland,H,UEFA,7,Arkadiusz Milik,FW,1994-02-28,Tychy,Poland,No,50.1236,18.9867,40,12,Napoli,ITA,Q137231
+Poland,Poland,H,UEFA,8,Karol Linetty,MF,1995-02-02,Żnin,Poland,No,52.8496,17.7199,20,1,Sampdoria,ITA,Q6373051
+Poland,Poland,H,UEFA,9,Robert Lewandowski,FW,1988-08-21,Warsaw,Poland,No,52.23,21.0111,95,55,Bayern Munich,GER,Q151269
+Poland,Poland,H,UEFA,10,Grzegorz Krychowiak,MF,1990-01-29,Gryfice,Poland,No,53.9167,15.2,51,2,West Bromwich Albion,ENG,Q1354322
+Poland,Poland,H,UEFA,11,Kamil Grosicki,MF,1988-06-08,Szczecin,Poland,No,53.4247,14.5553,57,12,Hull City,ENG,Q319884
+Poland,Poland,H,UEFA,12,Bartosz Białkowski,GK,1987-07-06,Braniewo,Poland,No,54.3819,19.8236,1,0,Ipswich Town,ENG,Q4244779
+Poland,Poland,H,UEFA,13,Maciej Rybus,MF,1989-08-19,Łowicz,Poland,No,52.1,19.9333,51,2,Lokomotiv Moscow,RUS,Q349046
+Poland,Poland,H,UEFA,14,Łukasz Teodorczyk,FW,1991-06-03,Żuromin,Poland,No,53.0661,19.9089,17,4,Anderlecht,BEL,Q4025656
+Poland,Poland,H,UEFA,15,Kamil Glik,DF,1988-02-03,Jastrzębie-Zdrój,Poland,No,49.95,18.5833,57,4,Monaco,FRA,Q63180
+Poland,Poland,H,UEFA,16,Jakub Błaszczykowski,MF,1985-12-14,Częstochowa,Poland,No,50.8096,19.1222,99,20,VfL Wolfsburg,GER,Q151025
+Poland,Poland,H,UEFA,17,Sławomir Peszko,MF,1985-02-19,Jedlicze,Poland,No,49.7164,21.6456,43,2,Lechia Gdańsk,POL,Q402320
+Poland,Poland,H,UEFA,18,Bartosz Bereszyński,DF,1992-07-12,Poznań,Poland,No,52.4083,16.9336,8,0,Sampdoria,ITA,Q466012
+Poland,Poland,H,UEFA,19,Piotr Zieliński,MF,1994-05-20,Ząbkowice Śląskie,Poland,No,50.5897,16.8124,33,5,Napoli,ITA,Q7197034
+Poland,Poland,H,UEFA,20,Łukasz Piszczek,DF,1985-06-03,Czechowice-Dziedzice,Poland,No,49.9133,19.0047,63,3,Borussia Dortmund,GER,Q153266
+Poland,Poland,H,UEFA,21,Rafał Kurzawa,MF,1993-01-29,Wieruszów,Poland,No,51.3,18.15,3,0,Górnik Zabrze,POL,Q20829557
+Poland,Poland,H,UEFA,22,Łukasz Fabiański,GK,1985-04-18,Kostrzyn nad Odrą,Poland,No,52.5883,14.6667,45,0,Swansea City,WAL,Q40596
+Poland,Poland,H,UEFA,23,Dawid Kownacki,FW,1997-03-14,Gorzów Wielkopolski,Poland,No,52.7333,15.25,2,1,Sampdoria,ITA,Q15983214
+Senegal,Senegal,H,CAF,1,Abdoulaye Diallo,GK,1992-03-30,Reims,France,Yes,49.2653,4.0286,17,0,Rennes,FRA,Q178493
+Senegal,Senegal,H,CAF,2,Adama Mbengue,DF,1993-12-01,Rufisque,Senegal,No,14.714,-17.2723,6,0,Caen,FRA,Q4680085
+Senegal,Senegal,H,CAF,3,Kalidou Koulibaly,DF,1991-06-20,Saint-Dié-des-Vosges,France,Yes,48.2842,6.9492,26,0,Napoli,ITA,Q3192187
+Senegal,Senegal,H,CAF,4,Kara Mbodji,DF,1989-11-22,Ndiass,Senegal,No,14.6392,-17.0878,52,5,Anderlecht,BEL,Q594733
+Senegal,Senegal,H,CAF,5,Idrissa Gueye,MF,1989-09-26,Dakar,Senegal,No,14.6726,-17.432,61,1,Everton,ENG,Q46679
+Senegal,Senegal,H,CAF,6,Salif Sané,DF,1990-08-25,Neuilly-sur-Seine,France,Yes,44.8801,-0.5231,22,0,Hannover 96,GER,Q1572632
+Senegal,Senegal,H,CAF,7,Moussa Sow,FW,1986-01-19,Mantes-la-Jolie,France,Yes,48.9906,1.7167,51,18,Bursaspor,TUR,Q314373
+Senegal,Senegal,H,CAF,8,Cheikhou Kouyaté,MF,1989-12-21,Dakar,Senegal,No,14.6726,-17.432,48,2,West Ham United,ENG,Q587620
+Senegal,Senegal,H,CAF,9,Mame Biram Diouf,FW,1987-12-16,Dakar,Senegal,No,14.6726,-17.432,49,10,Stoke City,ENG,Q19051
+Senegal,Senegal,H,CAF,10,Sadio Mané,FW,1992-04-10,Bambali,Senegal,No,12.6042,-15.6614,53,14,Liverpool,ENG,Q209942
+Senegal,Senegal,H,CAF,11,Cheikh N'Doye,MF,1986-03-29,Rufisque,Senegal,No,14.714,-17.2723,26,3,Birmingham City,ENG,Q18045127
+Senegal,Senegal,H,CAF,12,Youssouf Sabaly,DF,1993-03-05,Le Chesnay,France,Yes,48.8203,2.1303,5,0,Bordeaux,FRA,Q13882431
+Senegal,Senegal,H,CAF,13,Alfred N'Diaye,MF,1990-03-06,Paris,France,Yes,48.8567,2.3522,21,0,Wolverhampton Wanderers,ENG,Q984689
+Senegal,Senegal,H,CAF,14,Moussa Konaté,FW,1993-04-03,M'Bour,Senegal,No,14.4104,-16.9649,28,10,Amiens,FRA,Q2268270
+Senegal,Senegal,H,CAF,15,Diafra Sakho,FW,1989-12-24,Guédiawaye,Senegal,No,14.7724,-17.3884,12,3,Rennes,FRA,Q1208103
+Senegal,Senegal,H,CAF,16,Khadim N'Diaye,GK,1985-04-05,Saint-Louis,Senegal,No,16.0333,-16.5,26,0,Horoya,GUI,Q3195929
+Senegal,Senegal,H,CAF,17,Badou Ndiaye,MF,1990-10-27,Dakar,Senegal,No,14.6726,-17.432,20,1,Stoke City,ENG,Q11994721
+Senegal,Senegal,H,CAF,18,Ismaïla Sarr,FW,1998-02-25,Saint-Louis,Senegal,No,16.0333,-16.5,16,3,Rennes,FRA,Q26924482
+Senegal,Senegal,H,CAF,19,M'Baye Niang,FW,1994-12-19,Meulan-en-Yvelines,France,Yes,49.0061,1.9064,7,0,Torino,ITA,Q26522
+Senegal,Senegal,H,CAF,20,Keita Baldé,FW,1995-03-08,Arbúcies,Spain,Yes,41.8161,2.5142,19,3,Monaco,FRA,Q14945895
+Senegal,Senegal,H,CAF,21,Lamine Gassama,DF,1989-10-20,Marseille,France,Yes,43.2967,5.3764,36,0,Alanyaspor,TUR,Q716166
+Senegal,Senegal,H,CAF,22,Moussa Wagué,DF,1998-10-04,Bignona,Senegal,No,12.8097,-16.23,10,0,Eupen,BEL,Q28842103
+Senegal,Senegal,H,CAF,23,Alfred Gomis,GK,1993-09-05,Ziguinchor,Senegal,No,12.5861,-16.2707,1,0,SPAL,ITA,Q15984480

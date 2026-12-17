@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Whose Team? Where World Cup players were born, 2018 and 2026</title>
+  <meta name="description" content="A report in three acts on the birthplaces of every player at the 2018 and 2026 FIFA World Cups, and what they say about diaspora, borders and belonging.">
+  <meta name="theme-color" content="#0d3527">
+  <script>
+    document.documentElement.classList.replace('no-js', 'js');
+    // Never leave the loader up if a script fails.
+    setTimeout(function () { var l = document.getElementById('loader'); if (l) l.classList.add('done'); }, 4000);
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Geist+Mono:wght@400..600&family=Instrument+Serif:ital@0;1&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;1,6..72,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<!-- Loader: the floodlights warm up -->
+<div class="loader" id="loader" aria-hidden="true">
+  <div class="loader-inner">
+    <span class="loader-count" id="loader-count">0%</span>
+    <span class="loader-label">Floodlights warming up</span>
+  </div>
+</div>
+
+<!-- Top bar: appears once the reader leaves the pitch -->
+<nav class="topnav" id="topnav" aria-label="Sections">
+  <a class="topnav-title" href="#kickoff">Whose team?</a>
+  <ol class="topnav-acts">
+    <li><a href="#intro">Introduction</a></li>
+    <li><a href="#act1"><span class="mono">I</span> The Squads</a></li>
+    <li><a href="#act2"><span class="mono">II</span> The Shift</a></li>
+    <li><a href="#act3"><span class="mono">III</span> The Routes</a></li>
+    <li><a href="#data">Data</a></li>
+  </ol>
+  <a class="topnav-back" href="#kickoff">Back to kickoff ↑</a>
+</nav>
+
+<!-- Landing: the pitch, one dot per player, a ball on the centre spot -->
+<header class="kickoff" id="kickoff">
+  <canvas class="kickoff-field" id="field" aria-hidden="true"></canvas>
+  <svg class="kickoff-lines kickoff-lines-v" aria-hidden="true" focusable="false" viewBox="0 0 680 1050" preserveAspectRatio="none">
+    <rect x="10" y="10" width="660" height="1030" />
+    <line x1="10" y1="525" x2="670" y2="525" />
+    <rect x="148" y="10" width="384" height="165" />
+    <rect x="249" y="10" width="182" height="55" />
+    <rect x="148" y="875" width="384" height="165" />
+    <rect x="249" y="985" width="182" height="55" />
+  </svg>
+  <svg class="kickoff-lines kickoff-lines-h" aria-hidden="true" focusable="false" viewBox="0 0 1050 680" preserveAspectRatio="none">
+    <rect x="10" y="10" width="1030" height="660" />
+    <line x1="525" y1="10" x2="525" y2="670" />
+    <rect x="10" y="148" width="165" height="384" />
+    <rect x="10" y="249" width="55" height="182" />
+    <rect x="875" y="148" width="165" height="384" />
+    <rect x="985" y="249" width="55" height="182" />
+  </svg>
+  <svg class="kickoff-circle" aria-hidden="true" focusable="false" viewBox="0 0 200 200"><circle cx="100" cy="100" r="96" /></svg>
+
+  <div class="kickoff-inner">
+    <p class="eyebrow">A report in three acts</p>
+    <h1>Whose <em>team?</em></h1>
+    <p class="kickoff-sub">Where <span class="n" data-k="playersAll">—</span> players at two World Cups were born, read from every squad list of 2018 and 2026.</p>
+
+    <button type="button" class="ball" id="ball" aria-label="Kick off: open the report">
+      <svg viewBox="0 0 100 100" aria-hidden="true" focusable="false">
+        <circle cx="50" cy="50" r="47" class="ball-skin" />
+        <path class="ball-patch" d="M50 31 L67 43 L61 63 L39 63 L33 43 Z" />
+        <path class="ball-patch" d="M50 3 L62 10 L50 18 L38 10 Z" />
+        <path class="ball-patch" d="M93 39 L95 54 L82 52 L79 40 Z" />
+        <path class="ball-patch" d="M7 39 L21 40 L18 52 L5 54 Z" />
+        <path class="ball-patch" d="M24 86 L33 76 L41 86 L35 95 Z" />
+        <path class="ball-patch" d="M76 86 L65 95 L59 86 L67 76 Z" />
+        <path class="ball-seam" d="M50 18 L50 31 M67 43 L79 40 M61 63 L67 76 M39 63 L33 76 M33 43 L21 40" />
+        <circle cx="50" cy="50" r="47" class="ball-rim" />
+      </svg>
+    </button>
+
+    <p class="byline">A data story for the Seminar in Global Thought · Columbia University · Fall 2026</p>
+    <button type="button" class="open-btn" id="open-btn">Kick off <span aria-hidden="true">→</span></button>
+    <p class="hint"><span class="hint-touch">Tap the ball or swipe up</span><span class="hint-mouse">Click the ball, scroll, or press Enter</span></p>
+  </div>
+
+  <p class="kickoff-key" aria-hidden="true"><span class="dot dot-abroad"></span>One dot per 2026 player · violet if born abroad</p>
+</header>
+
+<main>
+  <!-- Introduction -->
+  <section class="section" id="intro">
+    <div class="wrap">
+      <p class="eyebrow eyebrow-dark">Introduction</p>
+      <h2 class="title">A national team is chosen, <em>player by player.</em></h2>
+      <div class="prose">
+        <p class="dek">Every four years each nation at the World Cup names a squad: 23 players in 2018, 26 in 2026. Each list answers an old question in public: who counts as one of us?</p>
+        <p>This report reads those lists for one detail, where each player was born. It covers <span class="n" data-k="squads18">—</span> squads in 2018 and <span class="n" data-k="squads26">—</span> in 2026, <span class="n" data-k="playersAll">—</span> players in all. A player is <em>born abroad</em> when he was born outside the country whose shirt he wore.</p>
+      </div>
+      <ol class="acts-index">
+        <li><a href="#act1"><span class="mono">Act I</span><b>The Squads</b><span>Every 2026 player, one square each. How many were born somewhere else?</span></a></li>
+        <li><a href="#act2"><span class="mono">Act II</span><b>The Shift</b><span>2018 against 2026. The share doubled, and not for the obvious reason.</span></a></li>
+        <li><a href="#act3"><span class="mono">Act III</span><b>The Routes</b><span>The lines from birthplace to shirt, and four squads up close.</span></a></li>
+      </ol>
+    </div>
+  </section>
+
+  <!-- Act I -->
+  <section class="section section-pitch" id="act1">
+    <div class="wrap wrap-wide">
+      <header class="act-head">
+        <p class="eyebrow">Act I</p>
+        <h2 class="act-title">The Squads</h2>
+        <p class="act-dek"><span class="n" data-k="squads26">—</span> teams, <span class="n" data-k="players26">—</span> players, one square each.</p>
+      </header>
+
+      <div class="beat">
+        <h3 class="beat-title">Nearly <em>one player in four</em> was born somewhere else.</h3>
+        <div class="stats">
+          <div class="stat"><span class="stat-num" data-k="pct26">—</span><span class="stat-lab">of 2026 players were born outside the country they played for</span></div>
+          <div class="stat"><span class="stat-num" data-k="majorityCount">—</span><span class="stat-lab">squads had more players born abroad than at home</span></div>
+          <div class="stat"><span class="stat-num" data-k="homegrown26">—</span><span class="stat-lab">squads were entirely homegrown</span></div>
+        </div>
+      </div>
+
+      <div class="sheet-layout">
+        <div class="sheet-text">
+          <p class="key">
+            <span class="key-item"><span class="swatch swatch-abroad"></span>Born abroad</span>
+            <span class="key-item"><span class="swatch swatch-home"></span>Born in the country he played for</span>
+            <span class="key-item"><span class="swatch swatch-half"></span>Halfway: 13 of 26</span>
+          </p>
+          <p>Each row is a national team of 26, sorted by how many were born abroad. <span class="n" data-k="majorityCount">—</span> squads crossed the halfway line: <span data-k="majorityList">—</span>. At the bottom, <span class="n" data-k="homegrown26">—</span> squads were entirely homegrown.</p>
+          <p>Both ends tell the same story. A national team is where a nation decides, in public, who counts as one of its own. For some nations that answer now runs mostly through their diaspora.</p>
+          <p class="interact"><span>Interaction</span>Point at or tap a square to see the player and where he was born.</p>
+        </div>
+        <figure class="sheet" id="sheet" aria-describedby="sheet-cap">
+          <p class="fig-no">Fig. 01 — <span data-k="players26">—</span> players, one square each</p>
+          <figcaption id="sheet-cap">All 48 squads at the 2026 World Cup, ordered by how many players were born abroad. Squads past the halfway line were mostly foreign-born.</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- Act II -->
+  <section class="section" id="act2">
+    <div class="wrap">
+      <header class="act-head">
+        <p class="eyebrow eyebrow-dark">Act II</p>
+        <h2 class="act-title">The Shift</h2>
+        <p class="act-dek">2018 against 2026: the share doubled in a single cycle.</p>
+      </header>
+
+      <div class="stats stats-two">
+        <div class="stat"><span class="stat-num stat-ochre" data-k="pct18">—</span><span class="stat-lab">born abroad, 2018</span></div>
+        <div class="stat"><span class="stat-num stat-violet" data-k="pct26">—</span><span class="stat-lab">born abroad, 2026</span></div>
+      </div>
+
+      <div class="steps-layout">
+        <div class="steps">
+          <div class="step" data-step="1">
+            <h3 class="beat-title">The share <em>doubled.</em></h3>
+            <p>In 2018, the last World Cup before FIFA changed its eligibility rules, <span class="n" data-k="pct18">—</span> of players were born outside the country they represented. By 2026 it was <span class="n" data-k="pct26">—</span>.</p>
+            <p>In 2018 only one squad, <span data-k="majority18List">—</span>, was mostly foreign-born. In 2026, <span class="n" data-k="majorityCount">—</span> were.</p>
+          </div>
+          <div class="step" data-step="2">
+            <h3 class="beat-title">But the old squads <em>barely moved.</em></h3>
+            <p>The rule change is the easy explanation, but the data points somewhere else. The <span class="n" data-k="sameN">—</span> squads that played at both tournaments went from <span class="n" data-k="same18">—</span> foreign-born to <span class="n" data-k="same26">—</span>.</p>
+            <p>The jump came from the <span class="n" data-k="newN">—</span> squads that expansion let in. They brought <span class="n" data-k="newAbroad">—</span> of the <span class="n" data-k="abroad26">—</span> foreign-born players. FIFA's biggest border decision wasn't who could play for whom. It was which nations got into the tournament at all.</p>
+            <p class="interact interact-light"><span>Interaction</span>Scroll to add the bars. Point at a bar for its value.</p>
+          </div>
+        </div>
+        <figure class="chart chart-groups" id="chart-groups" aria-describedby="cap-groups">
+          <p class="fig-no">Fig. 02 — Old squads against new ones</p>
+          <figcaption id="cap-groups">Share of players born abroad. Squads had 23 players in 2018 and 26 in 2026, so they are compared by share.</figcaption>
+        </figure>
+      </div>
+
+      <div class="beat">
+        <h3 class="beat-title">Squad by squad, <em>some leaned further in.</em></h3>
+        <div class="prose">
+          <p>For the squads at both tournaments, some relied more on players born abroad: <span data-k="risers">—</span>. Others moved the other way: <span data-k="fallers">—</span>.</p>
+          <p class="interact interact-light"><span>Interaction</span>Point at a row to see both years' counts.</p>
+        </div>
+      </div>
+      <figure class="chart" id="chart-dumbbell" aria-describedby="cap-dumbbell">
+        <p class="fig-no">Fig. 03 — <span data-k="sameN">—</span> squads, two tournaments</p>
+        <figcaption id="cap-dumbbell">Share of each squad born abroad in 2018 and 2026, for the squads that played at both.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- Act III -->
+  <section class="section section-night" id="act3">
+    <div class="wrap">
+      <header class="act-head">
+        <p class="eyebrow">Act III</p>
+        <h2 class="act-title">The Routes</h2>
+        <p class="act-dek">From birthplace to national team, along colonial corridors and migration routes.</p>
+      </header>
+
+      <div class="stats">
+        <div class="stat"><span class="stat-num" data-k="france26">—</span><span class="stat-lab">French-born players on other countries' squads in 2026, up from <span data-k="france18">—</span> in 2018</span></div>
+        <div class="stat"><span class="stat-num" data-k="birthCountries26">—</span><span class="stat-lab">birth countries sent players to other nations' squads</span></div>
+        <div class="stat"><span class="stat-num" data-k="top5share">—</span><span class="stat-lab">of foreign-born players came from just five countries</span></div>
+      </div>
+
+      <div class="prose">
+        <h3 class="beat-title">The lines <em>are not random.</em></h3>
+        <p>Each line runs from the country where players were born to the squad they played for. French-born players went from <span class="n" data-k="france18">—</span> in 2018, on <span class="n" data-k="france18sq">—</span> squads, to <span class="n" data-k="france26">—</span> in 2026, on <span class="n" data-k="france26sq">—</span>.</p>
+      </div>
+      <div class="controls map-controls">
+        <div class="chips" role="group" aria-label="Show one squad's lines">
+          <button type="button" class="chip" data-team="" aria-pressed="true">All squads</button>
+          <button type="button" class="chip" data-team="Curaçao" aria-pressed="false">Curaçao</button>
+          <button type="button" class="chip" data-team="Haiti" aria-pressed="false">Haiti</button>
+          <button type="button" class="chip" data-team="Morocco" aria-pressed="false">Morocco</button>
+        </div>
+        <label for="map-team">Any squad</label>
+        <select id="map-team"><option value="">All squads</option></select>
+      </div>
+      <p class="interact"><span>Interaction</span>Pick a squad to isolate its lines. Point at a line or circle for its count.</p>
+      <p class="map-note" id="map-note" aria-live="polite"></p>
+      <figure class="chart chart-map" id="chart-map" aria-describedby="cap-map">
+        <p class="fig-no">Fig. 04 — Birthplace to shirt, 2026</p>
+        <figcaption id="cap-map">Each country sits at a single point. Filled circles are birth countries, sized by players; rings are squads. Thicker lines carry more players.</figcaption>
+      </figure>
+
+      <div class="prose">
+        <h3 class="beat-title">The same corridors, <em>more players.</em></h3>
+        <p>Together, the five biggest birthplaces (<span data-k="top5names">—</span>) account for <span class="n" data-k="top5sum">—</span> of the <span class="n" data-k="abroad26">—</span> foreign-born players in 2026.</p>
+      </div>
+      <figure class="chart" id="chart-pairs" aria-describedby="cap-pairs">
+        <p class="fig-no">Fig. 05 — The ten biggest birthplaces</p>
+        <figcaption id="cap-pairs">Foreign-born players by birth country, 2018 and 2026 (top 10 in 2026).</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="section" id="cases">
+    <div class="wrap">
+      <header class="act-head act-head-small">
+        <p class="eyebrow eyebrow-dark">Act III, continued</p>
+        <h2 class="title">Four squads <em>up close</em></h2>
+        <p class="act-dek">Bars show where each squad's foreign-born players were born.</p>
+      </header>
+      <p class="fig-no fig-no-dark">Fig. 06 — Four squads, four stories</p>
+      <div class="cases">
+        <article class="case" data-team="Curaçao">
+          <p class="mono case-no">06a</p>
+          <h3>Curaçao</h3>
+          <p class="case-sub">Colonial history on the roster</p>
+          <p><span class="n" data-k="curNL">—</span> of Curaçao's 26 players were born in the Netherlands. The island is a constituent country of the Kingdom of the Netherlands, and its federation built a squad from Dutch-born players of Curaçaoan descent.</p>
+          <div class="case-bars"></div>
+        </article>
+        <article class="case" data-team="Morocco">
+          <p class="mono case-no">06b</p>
+          <h3>Morocco</h3>
+          <p class="case-sub">The diaspora builds the nation</p>
+          <p><span class="n" data-k="morAbroad">—</span> of Morocco's 26 players were born abroad, mostly in Spain, France, the Netherlands and Belgium. In 2018 it was <span class="n" data-k="mor18">—</span> of <span class="n" data-k="mor18p">—</span>: the pattern was already there.</p>
+          <div class="case-bars"></div>
+        </article>
+        <article class="case" data-team="Haiti">
+          <p class="mono case-no">06c</p>
+          <h3>Haiti</h3>
+          <p class="case-sub">Players get in, fans don't</p>
+          <p><span class="n" data-k="haiAbroad">—</span> of Haiti's 26 players were born abroad, <span class="n" data-k="haiFR">—</span> of them in France. The players were exempt from the US travel ban; most of Haiti's fans were not.</p>
+          <div class="case-bars"></div>
+        </article>
+        <article class="case" data-team="Japan">
+          <p class="mono case-no">06d</p>
+          <h3>Japan</h3>
+          <p class="case-sub">One line, and a lot of meaning</p>
+          <p>Japan had <span class="n" data-k="jpn26">—</span> foreign-born player: goalkeeper Zion Suzuki, born in <span data-k="suzukiPlace">—</span>, a few miles from the stadium that hosted the final. In 2018 its one foreign-born player, Gōtoku Sakai, was born in <span data-k="sakaiPlace">—</span>.</p>
+          <div class="case-bars"></div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appendix: the data -->
+  <section class="section" id="data">
+    <div class="wrap">
+      <header class="act-head act-head-small">
+        <p class="eyebrow eyebrow-dark">Appendix</p>
+        <h2 class="title">The team sheets</h2>
+      </header>
+      <div class="prose">
+        <p>One row per player. Pick a tournament, filter by squad, or search by name, town or club. Select a column heading to sort.</p>
+        <p class="downloads">Download: <a href="data/wc2026_players_birthplaces.csv" download>2026 players (CSV)</a> <a href="data/wc2018_players_birthplaces.csv" download>2018 players (CSV)</a></p>
+      </div>
+      <div class="controls">
+        <label for="t-year">Tournament</label>
+        <select id="t-year"><option value="2026">2026</option><option value="2018">2018</option></select>
+        <label for="t-team">Squad</label>
+        <select id="t-team"></select>
+        <label class="check"><input type="checkbox" id="t-abroad"> Born abroad only</label>
+        <input type="search" id="t-q" placeholder="Search player, birthplace, club" aria-label="Search players">
+      </div>
+      <p class="count" id="t-count" aria-live="polite"></p>
+      <div class="table-wrap">
+        <table class="table" id="players">
+          <thead><tr>
+            <th data-k="team" aria-sort="ascending"><button type="button">Squad</button></th>
+            <th data-k="no" class="num"><button type="button">No.</button></th>
+            <th data-k="player"><button type="button">Player</button></th>
+            <th data-k="pos"><button type="button">Pos.</button></th>
+            <th data-k="born"><button type="button">Born</button></th>
+            <th data-k="place"><button type="button">Birthplace</button></th>
+            <th data-k="country"><button type="button">Birth country</button></th>
+            <th data-k="abroad"><button type="button">Born abroad</button></th>
+            <th data-k="club"><button type="button">Club</button></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+
+      <div class="prose">
+        <h3 class="beat-title">By squad, <em>2018 and 2026</em></h3>
+        <p>A dash means the squad didn't play that year. Change is in percentage points.</p>
+      </div>
+      <div class="table-wrap">
+        <table class="table" id="squads">
+          <thead><tr>
+            <th data-k="team"><button type="button">Squad</button></th>
+            <th data-k="conf"><button type="button">Confederation</button></th>
+            <th data-k="a18" class="num"><button type="button">Born abroad 2018</button></th>
+            <th data-k="p18" class="num"><button type="button">Share 2018</button></th>
+            <th data-k="a26" class="num"><button type="button">Born abroad 2026</button></th>
+            <th data-k="p26" class="num" aria-sort="descending"><button type="button">Share 2026</button></th>
+            <th data-k="chg" class="num"><button type="button">Change</button></th>
+            <th data-k="top"><button type="button">Top foreign birthplace 2026</button></th>
+          </tr></thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Methodology -->
+  <section class="section" id="method">
+    <div class="wrap">
+      <div class="end-grid">
+        <div>
+          <p class="eyebrow eyebrow-dark">Data methodology</p>
+          <h2 class="title">How the data <em>was built</em></h2>
+        </div>
+        <ul class="method-list">
+          <li><strong>Squads.</strong> The final 26-player lists for all 48 teams in 2026 and the 23-player lists for all 32 teams in 2018, from Wikipedia's “2026 FIFA World Cup squads” and “2018 FIFA World Cup squads” pages, read December 11, 2026.</li>
+          <li><strong>Birthplaces.</strong> Each player's place of birth from Wikidata, matched through his Wikipedia article. The birth country is the country that place lies in today, so a player born in the Soviet-era Uzbek SSR counts as born in Uzbekistan.</li>
+          <li><strong>Born abroad</strong> means born outside the country of the team he played for. England and Scotland count as separate countries, so an England-born player for Scotland counts as born abroad.</li>
+          <li><strong>Checks.</strong> The 2018 result matches the Oxford Migration Observatory's published 11.1%. For 2026, Oxford reports 23.6% and GZERO counts 289 players; this dataset comes out a few players lower, a gap that late squad changes and borderline birthplaces can explain.</li>
+          <li><strong>Limits.</strong> Birthplace is not heritage. Many homegrown players are children of migrants, which this dataset does not capture.</li>
+          <li><strong>Map.</strong> Land outlines from Natural Earth, 1:110m.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plain-text summary -->
+  <section class="section" id="summary">
+    <div class="wrap">
+      <div class="end-grid">
+        <div>
+          <p class="eyebrow eyebrow-dark">The story in brief</p>
+          <h2 class="title">Full time</h2>
+        </div>
+        <div class="summary">
+          <p><b>Act I, The Squads.</b> At the 2026 World Cup, <span data-k="abroad26">—</span> of <span data-k="players26">—</span> players (<span data-k="pct26">—</span>) were born outside the country they played for. <span data-k="majorityCount">—</span> squads were mostly foreign-born; <span data-k="homegrown26">—</span> were entirely homegrown.</p>
+          <p><b>Act II, The Shift.</b> In 2018 the share was <span data-k="pct18">—</span>. Squads at both tournaments barely changed (<span data-k="same18">—</span> to <span data-k="same26">—</span>); the <span data-k="newN">—</span> squads added by expansion brought <span data-k="newAbroad">—</span> of the foreign-born players.</p>
+          <p><b>Act III, The Routes.</b> Players moved along colonial and migration corridors. France was the largest birthplace, with <span data-k="france26">—</span> French-born players on other squads. Curaçao, Morocco, Haiti and Japan show four different versions of the same question: whose team?</p>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="back-link" href="#kickoff">Back to kickoff ↑</a>
+    <p>Columbia University, Seminar in Global Thought, Fall 2026. Data: Wikipedia and Wikidata.</p>
+  </div>
+</footer>
+
+<div class="tip" id="tip" role="status" hidden></div>
+
+<script src="js/vendor/d3.v7.min.js"></script>
+<script src="data/data.js"></script>
+<script src="data/world.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
